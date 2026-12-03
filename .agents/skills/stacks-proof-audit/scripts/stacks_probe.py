@@ -91,10 +91,10 @@ def tag_candidates(repo, tag, limit):
                     if regex.search(line):
                         matches.append((path, number, line))
     candidates = []
-    for path, number, line in sorted(matches, key=lambda match: (str(match[0]), match[1]))[:limit]:
+    for path, number, line in sorted(matches, key=lambda match: (match[0].as_posix(), match[1]))[:limit]:
         relative = path.relative_to(repo)
         tier = relative.parts[0] if relative.parts[0] in ("StacksCore", "StacksFrontier", "Mathlib") else "project_root"
-        candidates.append({"path": str(relative), "line": number, "snippet": line.rstrip("\r\n"), "tier": tier})
+        candidates.append({"path": relative.as_posix(), "line": number, "snippet": line.rstrip("\r\n"), "tier": tier})
     return {
         "repo": str(repo), "tag": tag, "backend": backend,
         "candidate_count": len(matches), "truncated": len(matches) > limit,
