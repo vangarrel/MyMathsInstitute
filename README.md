@@ -19,6 +19,8 @@ Using a chat with file uploads? Attach the [series skill](.agents/skills/compare
 
 Start with the [research walkthrough](docs/getting-started.md). It shows how to fill in the [full prompt](prompts/agentic-maths-research-template.md), choose the size of the first round, and resume a project. There is also a [short brief](prompts/research-brief.md) you can copy into your manuscript folder.
 
+To give a project its own GitHub repository, select **Use this template → Create a new repository** on the [My Maths Institute repository page](https://github.com/vangarrel/MyMathsInstitute). Choose **Private** if you want to work on an unpublished manuscript with invited collaborators.
+
 | If you are asking… | A place to begin |
 | --- | --- |
 | Which comparison would make these two mirror constructions agree? | [Map the missing implications](.agents/skills/labyrinth-exploration/SKILL.md) |

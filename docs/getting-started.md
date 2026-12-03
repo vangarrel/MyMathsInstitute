@@ -9,6 +9,8 @@ git clone https://github.com/vangarrel/MyMathsInstitute.git
 cd MyMathsInstitute
 ```
 
+For a project that you and collaborators will keep on GitHub, open the [public template](https://github.com/vangarrel/MyMathsInstitute), select **Use this template → Create a new repository**, and choose an owner, name and visibility. Clone or download your new repository and open its folder in the same way. [GitHub's guide to starting from a template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template)
+
 Codex reads project skills in `.agents/skills`. To check discovery, open a fresh chat in this folder and ask it to locate the project copy of `$compare-enumerative-series`. Its path should end in `.agents/skills/compare-enumerative-series/SKILL.md`. You can also ask it to read that file by path. The dot at the start of `.agents` can make the folder invisible in a file browser. [Codex skills guide](https://developers.openai.com/codex/skills/)
 
 In another assistant with local file access, give it the path of the skill you want. In a chat with uploads, attach the prompt, the selected `SKILL.md`, any supporting pages needed for that question, and the mathematical sources you intend to share. A text-only conversation can work through the mathematics. Running a script or inspecting a local manuscript requires access to that file and the appropriate tool.
