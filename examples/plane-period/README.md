@@ -1,9 +1,9 @@
 # When does a mirror period first change?
 
-Let $W=x+y+(xy)^{-1}$ and $V=W+(xy)^8$ in $\mathbb{Q}[x^{\pm1},y^{\pm1}]$. Write $\operatorname{CT}(F)$ for the coefficient of $x^0y^0$ in $F$. The period is the formal power series
+Let $W=x+y+(xy)^{-1}$ and $V=W+(xy)^8$ in $\mathbb{Q}[x^{\pm1},y^{\pm1}]$. Write ${\rm CT}(F)$ for the coefficient of $x^0y^0$ in $F$. The period is the formal power series
 
 $$
-\pi_F(t)=\sum_{m\geq0}\operatorname{CT}(F^m)t^m.
+\pi_F(t)=\sum_{m\geq0}{\rm CT}(F^m)t^m.
 $$
 
 The [first-session prompt](../../README.md#try-one-calculation) asks for $\pi_W$ in every degree and the first degree in which $\pi_V$ differs.
