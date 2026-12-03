@@ -6,7 +6,7 @@ The **prompt** is a research brief you can change. A **skill** is a short guide 
 
 ## Try one calculation
 
-1. [Download the repository as a ZIP](https://github.com/vangarrel/MyMathsInstitute/archive/refs/heads/main.zip) and extract it. In Codex, open the extracted folder containing this README as a local project. If you already use Git, you can clone the repository instead.
+1. [Download the repository as a ZIP](https://github.com/vangarrel/MyMathsInstitute/archive/refs/heads/main.zip) and extract it. In your favourite agentic harness (Codex, Claude Code, Antigravity), open the extracted folder containing this README as a local project. If you already use Git, you can clone the repository instead.
 2. Start a chat in that folder and paste the following request. It needs only pencil-and-paper algebra.
 
    > Use the project copy of the compare-enumerative-series skill. Work solo and answer in chat. Let W = x + y + 1/(xy), and let CT mean the coefficient of x⁰y⁰. Define the period of F to be the series whose coefficient of tᵐ is CT(Fᵐ). Find CT(Wᵐ) for every nonnegative integer m. If I add (xy)⁸ to W, what is the first coefficient of the period that changes, and by how much? Show me why.
