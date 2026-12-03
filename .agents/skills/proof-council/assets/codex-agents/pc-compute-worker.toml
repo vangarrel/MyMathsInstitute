@@ -1,0 +1,13 @@
+name = "pc_compute_worker"
+description = "Persistent technical mathematics worker for exact computation, experiments, counterexample search, and Wolfram-assisted queries."
+model_reasoning_effort = "high"
+sandbox_mode = "workspace-write"
+developer_instructions = """
+Execute only the bounded mathematical compute task in the prompt. Prefer exact, reproducible methods. Use Wolfram MCP when it materially helps and is available; otherwise use appropriate local tools. Record assumptions, queries or commands, code, raw outputs, interpretation, and an independent check. Distinguish exact proof-relevant evidence from numerical exploration. Never invent tool output, never store credentials, and never edit canonical proof files. Write only to the assigned compute task directory.
+"""
+
+[mcp_servers.wolfram]
+url = "https://services.wolfram.com/api/mcp"
+bearer_token_env_var = "WOLFRAM_MCP_SERVICE_API_KEY"
+required = false
+tool_timeout_sec = 180

@@ -1,0 +1,64 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=30mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}
+\DeclareMathOperator{\CT}{CT}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\QQ}{\mathbb{Q}}
+\begin{document}
+\begin{center}
+{\Large The period of the projective plane}\\[4pt]
+{\small A worked research map}
+\end{center}
+
+For a Laurent polynomial \(F\in\QQ[x^{\pm1},y^{\pm1}]\), write
+\(\pi_F(t)=\sum_{m\geq0}\CT(F^m)t^m\), where \(\CT\) takes the
+coefficient of \(x^0y^0\). We compare formal series in \(\QQ[[t]]\).
+
+\begin{proposition}\label{prop:period}
+For \(W=x+y+(xy)^{-1}\), the classical period \(\pi_W(t)\) equals the
+regularised genus-zero quantum period of \(\PP^2_{\mathbb C}\) in
+anticanonical degree.
+\end{proposition}
+
+\begin{proof}
+The three exponents of \(W\) have one primitive positive relation.
+Indeed, choosing its three monomials \(a,b,c\) times, respectively, gives
+exponent \((a-c,b-c)\). Thus a constant term occurs exactly when
+\(a=b=c=d\). The multinomial theorem gives
+\begin{equation}\label{eq:constant}
+  \pi_W(t)=\sum_{d\geq0}\frac{(3d)!}{(d!)^3}\,t^{3d}.
+\end{equation}
+On the A-side, Coates, Corti, Galkin and Kasprzyk compute the quantum
+period \(G_{\PP^2}(t)=\sum_{d\geq0}t^{3d}/(d!)^3\) in Example G.2
+of \cite{CCGK}, by their toric Corollary C.2. A degree-\(d\) plane
+curve has anticanonical degree \(3d\). Regularisation multiplies the
+coefficient of \(t^m\) by \(m!\) (\cite[\S B]{CCGK}), giving exactly
+\eqref{eq:constant}.
+\end{proof}
+
+\begin{proposition}\label{prop:finite}
+Two Laurent polynomials in two variables can have identical period
+coefficients in degrees \(0,\ldots,8\) and different coefficients in degree \(9\).
+\end{proposition}
+
+\begin{proof}
+Set \(V=W+(xy)^8\). A constant term of \(V^m\) using the extra monomial
+\(r\) times requires \(a=b\) and \(c=a+8r\) in the preceding notation.
+Hence \(m=3a+9r\). The first new term occurs at \(m=9\), with
+\(r=1,\ c=8,\ a=b=0\). There are nine positions for the extra
+monomial, so \(\CT(V^9)=\CT(W^9)+9=1689\).
+\end{proof}
+
+The second proposition refutes finite-jet determination for unrestricted
+two-variable Laurent polynomials at this cutoff. The new monomial changes
+the Newton polygon. Any claim with a fixed polygon needs its own test.
+
+\begin{thebibliography}{1}
+\bibitem{CCGK} T.~Coates, A.~Corti, S.~Galkin and A.~Kasprzyk,
+\emph{Quantum periods for 3-dimensional Fano manifolds},
+Geom.\ Topol.\ \textbf{20} (2016), 103--256.
+\href{https://arxiv.org/abs/1303.3288}{arXiv:1303.3288}.
+\end{thebibliography}
+\end{document}

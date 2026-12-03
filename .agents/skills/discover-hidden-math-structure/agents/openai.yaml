@@ -1,0 +1,12 @@
+interface:
+  display_name: Discover Hidden Math Structure
+  short_description: Reverse-engineer theory from a single example
+  default_prompt: Use $discover-hidden-math-structure to uncover and rigorously test
+    the hidden structure behind this mathematical example.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

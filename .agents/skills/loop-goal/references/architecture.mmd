@@ -1,0 +1,20 @@
+flowchart TD
+  U[User goal] --> I[Intake questions and proposed contract]
+  I --> G[Initialize records, data, results, traces]
+  G --> L[Start loop folder]
+  L --> R[Research and resource resolution]
+  R --> H[Hypothesis and metric gate]
+  H --> A[Action or implementation]
+  A --> V[Full-run verification]
+  V --> C[Critic, validator, specialist review]
+  C --> D{Verdict}
+  D -->|accept| M[Update main results and commit]
+  D -->|reject| X[Keep trace and reason]
+  D -->|continue| N[Next loop]
+  D -->|blocked| B[Resolution record]
+  M --> IDX[Regenerate HTML index]
+  X --> IDX
+  N --> IDX
+  B --> IDX
+  IDX --> F[Frontier summary and branches]
+  F --> L

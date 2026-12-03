@@ -1,0 +1,15 @@
+interface:
+  display_name: Stacks Proof Audit
+  short_description: Audit proofs with Stacks tags and Lean evidence
+  default_prompt: Use $stacks-proof-audit to audit this written proof against the
+    Stacks Project and its Lean formalisation, checking exact hypotheses and reporting
+    what has actually been verified.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

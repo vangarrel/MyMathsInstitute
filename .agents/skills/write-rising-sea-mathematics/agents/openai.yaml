@@ -1,0 +1,11 @@
+interface:
+  display_name: "Rising-Sea Mathematics"
+  short_description: "Structure, proof outlines, and polished mathematical prose"
+  default_prompt: "Use $write-rising-sea-mathematics to outline the argument first, then write a rigorous mathematical paper in a style inspired by Rahul Pandharipande and Bernd Siebert, with the main proof structure explained in the introduction and each proof outlined before its details."
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

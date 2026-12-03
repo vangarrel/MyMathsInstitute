@@ -1,0 +1,15 @@
+interface:
+  display_name: "ProofCouncil"
+  short_description: "Multi-agent mathematical proof research"
+  default_prompt: "Use $proof-council for an explicitly requested independent proof-development and review workflow with exact source and proof provenance."
+
+policy:
+  allow_implicit_invocation: false
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "wolfram"
+      description: "Wolfram MCP for exact computation and mathematical knowledge"
+      transport: "streamable_http"
+      url: "https://services.wolfram.com/api/mcp"

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Discovery Proofs Exact Proof Coverage",
+  "type": "object",
+  "required": ["schema_version", "scope", "synthesis_path", "synthesis_sha256", "complete_proof_requirement", "entries", "passed", "errors"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "scope": {"enum": ["round", "programme"]},
+    "synthesis_path": {"type": "string", "minLength": 1},
+    "synthesis_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "complete_proof_requirement": {"const": "exact marker-delimited audited payload"},
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["statement_id", "canonical_proof_path", "canonical_proof_sha256", "audited_payload_sha256", "audited_payload_bytes", "exact_statement_sha256", "exact_statement_occurrences", "precise_statement_included", "inclusion_mode", "occurrences"],
+        "properties": {
+          "statement_id": {"type": "string", "pattern": "^S[0-9]{4,}$"},
+          "canonical_proof_path": {"type": "string", "minLength": 1},
+          "canonical_proof_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "audited_payload_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+          "audited_payload_bytes": {"type": "integer", "minimum": 0},
+          "exact_statement_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "exact_statement_occurrences": {"type": "integer", "minimum": 0},
+          "precise_statement_included": {"type": "boolean"},
+          "inclusion_mode": {"const": "embedded_exact_bytes"},
+          "occurrences": {"type": "integer", "minimum": 0}
+        },
+        "additionalProperties": false
+      }
+    },
+    "passed": {"type": "boolean"},
+    "errors": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

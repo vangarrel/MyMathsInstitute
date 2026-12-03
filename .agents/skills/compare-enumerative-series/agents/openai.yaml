@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare Enumerative Series"
+  short_description: "Compare mirror periods and curve-counting series"
+  default_prompt: "Use $compare-enumerative-series to compare these generating series in their stated coordinates and establish which coefficients or invariants agree."

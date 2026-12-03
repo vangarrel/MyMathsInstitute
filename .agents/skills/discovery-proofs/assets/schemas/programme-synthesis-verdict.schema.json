@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Discovery Proofs Programme Synthesis Verdict",
+  "type": "object",
+  "required": ["schema_version", "canonical_synthesis_hash", "canonical_author", "author_teams", "critic_teams", "consensus", "fresh_critic", "fresh_critic_agent", "fresh_critic_independent", "fatal_findings_open", "major_findings_open", "source_scope_passed", "claim_ledger_passed", "input_hashes"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "canonical_synthesis_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "canonical_author": {"type": "string"},
+    "author_teams": {"type": "array", "minItems": 2},
+    "critic_teams": {"type": "array", "minItems": 2},
+    "consensus": {"enum": ["accept", "revise", "reject", "pending"]},
+    "fresh_critic": {"enum": ["accept", "reject", "pending"]},
+    "fresh_critic_agent": {"type": ["string", "null"]},
+    "fresh_critic_independent": {"type": "boolean"},
+    "fatal_findings_open": {"type": "array"},
+    "major_findings_open": {"type": "array"},
+    "source_scope_passed": {"type": "boolean"},
+    "claim_ledger_passed": {"type": "boolean"},
+    "input_hashes": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{longtable}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Discovery Proofs Round @@ROUND@@: Synthesis Report}
+\author{Discovery Proofs}
+\date{@@DATE@@}
+
+\begin{document}
+\maketitle
+
+\section{Round remit and goal alignment}
+@@ROUND_REMIT@@
+
+\section{Decision}
+@@DECISION@@
+
+\section{Exact statements and complete audited proofs}
+Copy each accepted proof's complete marker-delimited audited payload here byte-for-byte. The strict gate rejects summaries, paraphrases, or hash-only references.
+
+@@VERIFIED_PROGRESS@@
+
+\section{Hash binding and provenance}
+@@PROOF_HASHES@@
+
+\section{Refuted or superseded statements}
+@@REFUTED@@
+
+\section{Approach-family portfolio}
+@@PORTFOLIO@@
+
+\section{Blocked routes and reopening conditions}
+@@BLOCKED@@
+
+\section{Unresolved frontier and next round}
+@@NEXT_ROUND@@
+
+\end{document}

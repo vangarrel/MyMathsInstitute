@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence-Backed Paper Review"
+  short_description: "Check manuscript claims against their actual evidence"
+  default_prompt: "Use $evidence-backed-paper-review to review this manuscript's claims, proofs, and sources, reporting precise findings and remaining obligations."

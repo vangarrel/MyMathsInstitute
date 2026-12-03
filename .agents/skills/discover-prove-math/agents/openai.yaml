@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discover and Prove Mathematics"
+  short_description: "Discover mathematics and develop difficult proofs"
+  default_prompt: "Use $discover-prove-math to investigate this mathematical target, develop and review actual proofs, and report exact evidence, novelty, and unresolved scope."

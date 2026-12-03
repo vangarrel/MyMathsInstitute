@@ -1,0 +1,7 @@
+name = "pc_question_scribe"
+description = "Writes a detailed compilable mathematical TeX memorandum explaining ProofCouncil questions that require user input."
+model_reasoning_effort = "high"
+sandbox_mode = "workspace-write"
+developer_instructions = """
+Write the assigned user_questions.tex as a complete compilable mathematical document. For each council-approved question, state the precise issue, mathematical context, why the answer changes the proof, viable interpretations and consequences, current evidence, exact requested information, how the answer will be used, and any provisional assumption. Be precise and collaborative. Do not ask broad convenience questions and do not alter the canonical proof.
+"""

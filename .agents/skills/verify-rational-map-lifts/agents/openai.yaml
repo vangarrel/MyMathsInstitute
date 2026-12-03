@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Rational Map Lifts"
+  short_description: "Check domains, fibres and lifts of plane maps"
+  default_prompt: "Use $verify-rational-map-lifts to determine which targets this plane map attains on the specified domain and over the stated field."

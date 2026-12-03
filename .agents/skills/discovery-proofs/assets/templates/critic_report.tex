@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{longtable}
+
+\title{Critic Report for @@STATEMENT_ID@@}
+\author{Discovery Proofs Critic Council}
+\date{@@DATE@@}
+
+\begin{document}
+\maketitle
+
+\section{Audited artifact}
+Canonical proof SHA-256: \texttt{@@CANONICAL_HASH@@}.
+
+\section{Exact theorem and dependency graph}
+@@THEOREM_AND_GRAPH@@
+
+\section{Adversarial tests performed}
+@@TESTS@@
+
+\section{Findings}
+@@FINDINGS@@
+
+\section{Source-scope and formal checks}
+@@SOURCE_AND_FORMAL@@
+
+\section{Consensus verdict}
+@@CONSENSUS@@
+
+\section{Fresh-referee verdict}
+@@FRESH_VERDICT@@
+
+\end{document}

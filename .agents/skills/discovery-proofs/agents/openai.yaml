@@ -1,0 +1,15 @@
+interface:
+  display_name: "Discovery Proofs"
+  short_description: "Recursive multi-agent mathematical discovery"
+  default_prompt: "Use $discovery-proofs for an explicitly requested portfolio of independent mathematical routes with durable claims and frontier records."
+
+policy:
+  allow_implicit_invocation: false
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "wolfram"
+      description: "Optional Wolfram MCP for exact computation, symbolic checks, and mathematical data"
+      transport: "streamable_http"
+      url: "https://services.wolfram.com/api/mcp"

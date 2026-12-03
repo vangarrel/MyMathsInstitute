@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{@@TITLE@@}
+\author{Discovery Proofs}
+\date{@@DATE@@}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\begin{tabular}{ll}
+Statement ID: & \texttt{@@STATEMENT_ID@@}\\
+Approach families: & @@FAMILY_IDS@@\\
+Evidence status: & @@STATUS@@\\
+Canonical hash record: & See \texttt{canonical.json} and the critic report.
+\end{tabular}
+\end{center}
+
+% DP-AUDITED-PAYLOAD-BEGIN @@STATEMENT_ID@@
+\section{Statement}
+
+\begin{theorem}[@@THEOREM_NAME@@]\label{thm:main}
+@@EXACT_STATEMENT@@
+\end{theorem}
+
+\section{Definitions and conventions}
+
+@@DEFINITIONS@@
+
+\section{Dependency map}
+
+@@DEPENDENCY_MAP@@
+
+\section{Proof}
+
+\begin{proof}
+@@PROOF_BODY@@
+\end{proof}
+
+\section{Boundary cases and falsification checks}
+
+@@BOUNDARY_CHECKS@@
+
+\section{Source scope and provenance}
+
+@@SOURCE_SCOPE@@
+
+\section{Relation to the target problem}
+
+@@PROGRESS_LINK@@
+% DP-AUDITED-PAYLOAD-END @@STATEMENT_ID@@
+
+\bibliographystyle{alpha}
+\bibliography{references}
+\end{document}

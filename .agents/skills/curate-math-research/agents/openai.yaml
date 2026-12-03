@@ -1,0 +1,4 @@
+interface:
+  display_name: "Curate Mathematics Research"
+  short_description: "Organize current results, sources, and open work"
+  default_prompt: "Use $curate-math-research to organize this research project around its current TeX results, exact claim status, and unresolved obligations."

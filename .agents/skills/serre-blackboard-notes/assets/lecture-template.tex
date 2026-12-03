@@ -1,0 +1,197 @@
+% A worked template, not a complete one-hour lecture.
+% Replace the mathematical example, title, sources, and delivery estimates.
+% Keep essential mathematical information outside removable environments.
+% Mode is set externally by scripts/build_notes.py; handout is the default.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{etoolbox,comment}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{1em}
+\setlength{\parskip}{0.3em}
+\raggedbottom
+
+\providecommand{\NotesMode}{handout}
+\newif\ifBoardNotes
+\newif\ifLecturerNotes
+\ifdefstring{\NotesMode}{board}{\BoardNotestrue}{}
+\ifdefstring{\NotesMode}{lecturer}{\LecturerNotestrue}{}
+
+% Translate these captions when writing in another language.
+\newcommand{\OralLabel}{Oral comment}
+\newcommand{\DeliveryLabel}{Delivery cue}
+\newcommand{\ProofIdeaLabel}{Proof idea}
+\newcommand{\QuotedLabel}{Quoted input; not proved here}
+\newcommand{\SupplementLabel}{the supplementary handout}
+\newcommand{\AppendixLabel}{Appendix}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newenvironment{proofidea}
+  {\par\noindent\textit{\ProofIdeaLabel.}\ }
+  {\par\smallskip}
+\newenvironment{quotedinput}
+  {\par\noindent\textit{\QuotedLabel.}\ }
+  {\par\smallskip}
+% Define each removable environment only in modes where it is included.
+% Defining it first and then using \excludecomment can leave an incompatible
+% end command. Begin/end lines must be on lines of their own.
+% Do not nest removable environments of the same name.
+\ifBoardNotes
+  \excludecomment{oral}
+  \excludecomment{delivery}
+  \excludecomment{supplement}
+\else
+  \newenvironment{oral}
+    {\par\smallskip\begingroup\small\noindent\textit{\OralLabel.}\ }
+    {\par\endgroup\smallskip}
+  \newenvironment{supplement}{}{}
+  \ifLecturerNotes
+    \newenvironment{delivery}
+      {\par\smallskip\begingroup\small\noindent\textit{\DeliveryLabel.}\ }
+      {\par\endgroup\smallskip}
+  \else
+    \excludecomment{delivery}
+  \fi
+\fi
+
+% Avoid a dangling reference when an appendix is absent from board mode.
+\newcommand{\handoutref}[1]{%
+  \ifBoardNotes\SupplementLabel\else\AppendixLabel~\ref{#1}\fi}
+
+\newcommand{\LectureTitle}{Invariant complements and averaging}
+\hypersetup{pdftitle={\LectureTitle}}
+
+\begin{document}
+\begin{center}
+  {\Large\bfseries\LectureTitle\par}
+\end{center}
+\medskip
+
+\begin{oral}
+This is a short worked example of the template, not a full lecture.
+The question is whether a decomposition of vector spaces can be made
+compatible with a group action. Only elementary linear algebra and
+finite groups are assumed.
+\end{oral}
+
+\begin{delivery}
+Plan about 12--15 minutes for the core, subject to the audience's pace.
+Keep the hypotheses and the averaging formula visible. These are estimates,
+not timings from a rehearsal.
+\end{delivery}
+
+\section{Invariant complements}
+Let $G$ be a finite group, $k$ a field, and $V$ a finite-dimensional
+$k$-vector space. A representation of $G$ on $V$ is a homomorphism
+$G\to\operatorname{GL}(V)$. Write $gv$ for the action of $g$ on $v$.
+A subspace $W\subseteq V$ is \emph{invariant} if $gW=W$ for every $g\in G$.
+
+\noindent\textbf{Question.}
+Does an invariant subspace $W$ admit an invariant complement in $V$?
+
+\begin{theorem}[Maschke, complement form]\label{thm:complement}
+Assume that $|G|$ is invertible in $k$.
+Every invariant subspace $W\subseteq V$ has an invariant complement.
+\end{theorem}
+
+This is the complement argument in
+\cite[Theorem~4.1.1(i), proof]{Etingof}.
+
+\begin{oral}
+Linear algebra supplies a complement, but not necessarily an invariant one.
+We will change the projection rather than try to change a basis directly.
+\end{oral}
+
+\begin{proof}
+Choose a $k$-linear map $q:V\to W$ with $q|_W=\operatorname{id}_W$.
+Put $m=|G|$ and define
+\[
+ P:V\longrightarrow W,\qquad
+ P(v)=\frac{1}{m}\sum_{g\in G} g\,q(g^{-1}v).
+\]
+For $w\in W$, each summand equals $w$, so $P(w)=w$.
+For $h\in G$, substitute $g=hu$ to obtain
+\[
+ P(hv)=\frac{1}{m}\sum_{u\in G}hu\,q(u^{-1}v)=hP(v).
+\]
+Thus $\ker P$ is invariant. Since $P|_W=\operatorname{id}_W$, we have
+$V=W\oplus\ker P$.
+\end{proof}
+
+The elementary construction of $q$ is recalled in
+\handoutref{app:projection}.
+
+\begin{oral}
+The sum runs through all the symmetries. Multiplying its index by $h$
+permutes the terms; this is the reason the new projection is equivariant.
+\end{oral}
+
+\begin{delivery}
+Pause at the change of index. Ask which hypothesis makes division by $m$
+possible. If time is short, keep the counterexample's statement and quote
+its two-line verification rather than dropping the characteristic issue.
+\end{delivery}
+
+\begin{samepage}
+\subsection{Why the characteristic matters}
+Now let $k$ have characteristic $p>0$, let $G=C_p$, and let a generator
+$\sigma$ act on $k^2$ by
+\[
+ \sigma=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+\]
+Writing $\sigma=I+N$, we have $N^2=0$ and $\sigma^p=I$, so this defines
+a representation. The line $W=ke_1$ is invariant, but has no invariant
+complement. Indeed, any complement has the form $k(ae_1+e_2)$, whereas
+\[
+ \sigma(ae_1+e_2)=(ae_1+e_2)+e_1\notin k(ae_1+e_2).
+\]
+
+\noindent\textbf{Conclusion.}
+When $|G|$ is invertible, averaging turns a linear projection into an
+equivariant one. Without that hypothesis, an invariant complement may
+not exist.
+\end{samepage}
+
+\begin{supplement}
+\appendix
+\section{A projection onto a subspace}\label{app:projection}
+Choose a basis $w_1,\ldots,w_r$ of $W$ and extend it to a basis
+$w_1,\ldots,w_r,v_1,\ldots,v_s$ of $V$. The linear map defined by
+$q(w_i)=w_i$ and $q(v_j)=0$ restricts to the identity on $W$.
+No invariance of the chosen complement is assumed.
+
+\begin{exercise}
+Suppose that $|G|$ is invertible in $k$. Define
+\[
+ R(v)=\frac{1}{|G|}\sum_{g\in G}gv.
+\]
+Show that $R$ is a projection onto
+$V^G=\{v\in V:gv=v\text{ for all }g\in G\}$.
+\end{exercise}
+\noindent\emph{Hint.}
+Reindex the sum to show that $R(v)$ is fixed by every group element.
+Then check that $R$ is the identity on $V^G$.
+\end{supplement}
+
+\begin{thebibliography}{9}
+\bibitem{Etingof}
+P.~Etingof, O.~Golberg, S.~Hensel, T.~Liu, A.~Schwendner,
+D.~Vaintrob, and E.~Yudovina,
+\emph{Introduction to Representation Theory},
+Section~4.1, Theorem~4.1.1(i), proof, pp.~61--62.
+\href{https://math.mit.edu/~etingof/reprbook.pdf}{Author-hosted text}.
+\end{thebibliography}
+\end{document}

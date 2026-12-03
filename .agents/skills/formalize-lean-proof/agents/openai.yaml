@@ -1,0 +1,4 @@
+interface:
+  display_name: "Formalize Lean Proof"
+  short_description: "Construct and verify faithful Lean proofs"
+  default_prompt: "Use $formalize-lean-proof to formalise this proof in the pinned project and verify its exact mathematical coverage."

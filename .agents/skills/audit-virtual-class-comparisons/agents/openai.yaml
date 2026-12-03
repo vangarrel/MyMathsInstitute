@@ -1,0 +1,4 @@
+interface:
+  display_name: "Virtual Class Comparisons"
+  short_description: "Check pushforwards and gluing of virtual classes"
+  default_prompt: "Use $audit-virtual-class-comparisons to check this virtual pushforward and identify the cycle and hypotheses on which the comparison depends."

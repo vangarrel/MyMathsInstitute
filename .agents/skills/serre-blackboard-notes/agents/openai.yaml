@@ -1,0 +1,6 @@
+interface:
+  display_name: "Serre Blackboard Notes"
+  short_description: "Rigorous, timed mathematics notes for the blackboard"
+  default_prompt: "Use $serre-blackboard-notes to turn my mathematics topic and sources into a timed outline and blackboard-ready LaTeX notes, separating oral explanations from the mathematical text."
+policy:
+  allow_implicit_invocation: true

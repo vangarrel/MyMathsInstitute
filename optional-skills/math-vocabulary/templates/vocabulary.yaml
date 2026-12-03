@@ -1,0 +1,85 @@
+# A proposed vocabulary for a calibration experiment over F_2.
+schema_version: 1
+problem:
+  name: rank-nullity
+  statement_files: [problem_frame.md]
+  frame: problem_frame.md
+  rows: One row per matrix over the field with two elements.
+literature:
+  index: literature/index.md
+  papers_json: literature/papers.json
+budget:
+  max_feature_columns: 3
+  max_extra_unary: 0
+  max_extra_binary: 0
+items:
+  - id: ncols
+    name: ncols
+    kind: column
+    role: feature
+    math: Dimension of the source of the matrix.
+    latex: 'n := \dim V'
+    why: Distinguishes the sizes of the source spaces.
+    varies_across: [source dimension]
+    sources: [statement]
+    tier: core
+    implementation: {route: precompute, recipe: Count columns., cost: cheap, precision: exact}
+    status: proposed
+  - id: rk
+    name: rk
+    kind: column
+    role: feature
+    math: Dimension of the image.
+    latex: 'r := \dim\operatorname{im}(A)'
+    why: Measures how many independent directions reach the target.
+    varies_across: [matrix, source dimension, target dimension]
+    sources: [statement]
+    tier: core
+    implementation: {route: precompute, recipe: Count pivots after row reduction over the field., cost: cheap, precision: exact}
+    status: proposed
+  - id: nullty
+    name: nullty
+    kind: column
+    role: feature
+    math: Dimension of the kernel.
+    latex: '\nu := \dim\ker(A)'
+    why: Measures the directions annihilated by the matrix.
+    varies_across: [matrix, source dimension]
+    sources: [statement]
+    tier: core
+    implementation:
+      route: precompute
+      recipe: For these small matrices enumerate the binary source vectors sent to zero and take the exact base-two logarithm of their count.
+      cost: cheap
+      precision: exact
+      independent_of: [rk]
+    status: proposed
+  - id: plus
+    name: '+'
+    kind: binary_operator
+    math: Integer addition.
+    latex: '(a,b) \mapsto a+b'
+    why: Allows the search to express dimension additivity.
+    sources: [statement]
+    tier: core
+    implementation: {route: builtin}
+    status: proposed
+  - id: equals
+    name: equals
+    kind: predicate
+    math: Equality of two integers.
+    latex: '(a,b) \mapsto [a=b]'
+    why: Allows exact recovery of the calibration identity.
+    sources: [statement]
+    tier: core
+    implementation: {route: builtin}
+    status: proposed
+recovery_targets:
+  - id: rank_nullity
+    statement: 'equals(ncols, rk + nullty)'
+    latex: 'n = r + \nu'
+    sources: [statement]
+premises: []
+excluded:
+  - id: inferred_nullity
+    reason: Computing the nullity by subtracting the rank from the source dimension would build the target identity into the data.

@@ -1,0 +1,36 @@
+{
+  "title": "The period of the projective plane",
+  "target": "period",
+  "claims": [
+    {
+      "id": "period",
+      "title": "The all-degree comparison",
+      "statement": "For W = x + y + (xy)⁻¹, the classical period equals the regularised genus-zero quantum period of the complex projective plane in ℚ[[t]], with t graded by anticanonical degree.",
+      "status": "proved",
+      "uses": ["lattice", "quantum"],
+      "evidence": [{"kind": "argument", "detail": "In degree 3d, regularisation multiplies the A-model coefficient by (3d)!, giving exactly the B-model coefficient. Both series vanish in the other positive degrees. See period.tex, prop:period."}]
+    },
+    {
+      "id": "lattice",
+      "title": "The positive lattice relation",
+      "statement": "The constant term of Wᵐ vanishes unless m = 3d, when it is (3d)!/(d!)³.",
+      "status": "proved",
+      "evidence": [{"kind": "argument", "detail": "A monomial with multiplicities a,b,c has exponent (a−c,b−c). Hence a=b=c, and the multinomial coefficient counts all choices. See period.tex, eq:constant."}]
+    },
+    {
+      "id": "quantum",
+      "title": "The A-model input",
+      "statement": "The ordinary quantum period of the complex projective plane has coefficient 1/(d!)³ in anticanonical degree 3d and vanishes in the remaining positive degrees.",
+      "status": "proved",
+      "evidence": [{"kind": "source", "detail": "Coates, Corti, Galkin and Kasprzyk, Quantum periods for 3-dimensional Fano manifolds (2016), Example G.2 and Corollary C.2. Section B gives regularisation. The toric weights here are (1,1,1).", "url": "https://arxiv.org/abs/1303.3288"}]
+    },
+    {
+      "id": "finite-jet",
+      "title": "The finite-coefficient shortcut",
+      "statement": "For any two Laurent polynomials in two variables over ℚ, agreement of their period coefficients through degree eight forces equality of their periods.",
+      "status": "refuted",
+      "evidence": [{"kind": "counterexample", "detail": "Take W and V = W + (xy)⁸. A constant term using r new factors has degree 3a+9r. Their first discrepancy is 1689−1680 = 9 in degree nine. See period.tex, prop:finite."}],
+      "lesson": "To pass to all degrees, identify a coefficient formula or a common recurrence with uniqueness. This counterexample changes the Newton polygon."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Discovery Proofs Root Synthesis Inputs",
+  "type": "object",
+  "required": ["schema_version", "problem_id", "original_problem", "current_goal", "round_syntheses", "accepted_proofs", "round_evaluations", "input_set_sha256", "updated_at"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "problem_id": {"type": "string"},
+    "original_problem": {"type": "object"},
+    "current_goal": {"type": "object"},
+    "round_syntheses": {"type": "array"},
+    "accepted_proofs": {"type": "array"},
+    "round_evaluations": {"type": "object"},
+    "input_set_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "updated_at": {"type": "string"}
+  },
+  "additionalProperties": false
+}

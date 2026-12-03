@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openai.local/discovery-proofs/statement-registry.schema.json",
+  "title": "Discovery Proofs Statement Registry",
+  "type": "object",
+  "required": ["schema_version", "problem_id", "statements", "history"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "problem_id": {"type": "string"},
+    "statements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "statement_id",
+          "title",
+          "type",
+          "exact_statement_tex",
+          "exact_statement_sha256",
+          "family_ids",
+          "relation_to_target",
+          "acceptance_test",
+          "status",
+          "proof_artifacts",
+          "critic_artifacts",
+          "history"
+        ],
+        "properties": {
+          "statement_id": {"type": "string", "pattern": "^S[0-9]{4,}$"},
+          "title": {"type": "string", "minLength": 1},
+          "type": {
+            "enum": [
+              "target",
+              "intermediate",
+              "equivalence",
+              "reduction",
+              "adjacent",
+              "obstruction",
+              "counterexample",
+              "classification"
+            ]
+          },
+          "exact_statement_tex": {"type": "string", "minLength": 8},
+          "exact_statement_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "family_ids": {"type": "array", "items": {"type": "string", "pattern": "^F[0-9]{4,}$"}},
+          "relation_to_target": {
+            "enum": ["target", "strictly_weaker", "equivalent", "stronger", "orthogonal_but_informative"]
+          },
+          "status": {
+            "enum": [
+              "candidate",
+              "plausible",
+              "selected_for_proof",
+              "proof_in_progress",
+              "verified",
+              "conditional",
+              "refuted",
+              "blocked",
+              "superseded",
+              "retired"
+            ]
+          },
+          "canonical_hash": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+          "proof_artifacts": {"type": "array", "items": {"type": "string"}},
+          "critic_artifacts": {"type": "array", "items": {"type": "string"}},
+          "history": {"type": "array"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "history": {"type": "array"}
+  },
+  "additionalProperties": true
+}

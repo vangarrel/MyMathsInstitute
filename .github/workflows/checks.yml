@@ -1,0 +1,24 @@
+name: Check the research kit
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  kit:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.11"
+      - run: python -X utf8 scripts/check.py
+      - run: python -X utf8 -m unittest discover -s .agents/skills/loop-goal/scripts -p test_metric_acceptance.py
+      - run: python -X utf8 -m unittest discover -s .agents/skills/maths-paper-wiki/scripts -p test_check_wiki.py
+      - run: python -X utf8 -m unittest discover -s .agents/skills/stacks-proof-audit/scripts -p test_stacks_probe.py
+    env:
+      PYTHONUTF8: "1"

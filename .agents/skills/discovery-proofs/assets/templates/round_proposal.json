@@ -1,0 +1,30 @@
+{
+  "title": "@@ROUND_TITLE@@",
+  "primary_family_id": "F0001",
+  "target_statement_ids": [],
+  "mechanism": "@@PRIMARY_MECHANISM@@",
+  "distinguishing_feature": "@@DISTINGUISHING_FEATURE@@",
+  "target_link": "@@TARGET_LINK@@",
+  "round_remit": "@@ROUND_REMIT@@",
+  "resource_envelope": "@@RESOURCE_ENVELOPE@@",
+  "grace_period": "@@GRACE_PERIOD@@",
+  "first_tests": ["@@FIRST_TEST@@"],
+  "falsification_tests": ["@@FALSIFICATION_TEST@@"],
+  "kill_criteria": ["@@KILL_CRITERION@@"],
+  "expected_artifacts": ["@@EXPECTED_ARTIFACT@@"],
+  "mathematical_milestones": ["@@MATHEMATICAL_MILESTONE@@"],
+  "negative_result_value": "@@NEGATIVE_RESULT_VALUE@@",
+  "internal_variants": [
+    {"variant_id": "V01", "name": "@@VARIANT_ONE@@", "distinguishing_feature": "@@VARIANT_ONE_FEATURE@@", "first_test": "@@VARIANT_ONE_TEST@@", "kill_test": "@@VARIANT_ONE_KILL@@"},
+    {"variant_id": "V02", "name": "@@VARIANT_TWO@@", "distinguishing_feature": "@@VARIANT_TWO_FEATURE@@", "first_test": "@@VARIANT_TWO_TEST@@", "kill_test": "@@VARIANT_TWO_KILL@@"}
+  ],
+  "literature_exposure_plan": {
+    "baseline_scope": "@@BASELINE_SCOPE@@",
+    "blind_teams": ["@@BLIND_TEAM@@"],
+    "full_literature_teams": ["@@SOURCE_TEAM@@"],
+    "release_checkpoint": "@@RELEASE_CHECKPOINT@@"
+  },
+  "cross_pollination_objects": ["lemma"],
+  "active_round_comparisons": [],
+  "orchestrator": {"name": "@@ORCHESTRATOR_NAME@@", "field_match": "@@ORCHESTRATOR_FIELD@@"}
+}

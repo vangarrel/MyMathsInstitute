@@ -1,0 +1,14 @@
+interface:
+  display_name: Maths Paper Wiki
+  short_description: Build a maths wiki with explanations and proof maps
+  default_prompt: Use $maths-paper-wiki to turn this research paper into a linked
+    wiki explaining its ideas, hypotheses, and proof structure.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

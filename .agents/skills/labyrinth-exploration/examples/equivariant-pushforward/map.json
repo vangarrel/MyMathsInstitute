@@ -1,0 +1,45 @@
+{
+  "title": "Recovering a virtual class before localisation",
+  "target": "geometric-equality",
+  "claims": [
+    {
+      "id": "geometric-equality",
+      "title": "Equality of two virtual pushforwards",
+      "statement": "In this model problem, a fixed geometric comparison gives a homogeneous difference δ in a finitely generated graded ℚ[u]-module M. Its images in M[1/u] and M/uM vanish by hypothesis. The target is δ = 0 in this particular M.",
+      "status": "unresolved",
+      "routes": ["two-tests", "torsion-criterion"],
+      "next": "Identify the actual module in the grading of δ and compute the part of uT in that degree."
+    },
+    {
+      "id": "two-tests",
+      "title": "The unrestricted algebraic deduction",
+      "statement": "For every finitely generated ℚ[u]-module M, simultaneous vanishing in M[1/u] and M/uM forces a class to vanish in M.",
+      "status": "refuted",
+      "evidence": [{"kind": "counterexample", "detail": "In ℚ[u]/(u²), the nonzero class u lies in uM and is killed by u. See kernel.tex, ex:torsion."}],
+      "lesson": "Both tests can miss the same torsion class. This counterexample applies to the unrestricted assertion about modules."
+    },
+    {
+      "id": "torsion-criterion",
+      "title": "Recovery in the degree of the difference",
+      "statement": "Under the model problem’s two given vanishing conditions, δ = 0 if the component of uT in its degree vanishes, where T consists of elements killed by a power of u.",
+      "status": "conditional",
+      "uses": ["joint-kernel"],
+      "assumes": ["torsion-vanishing"],
+      "evidence": [{"kind": "argument", "detail": "The joint kernel at r=1 is uT. Take the homogeneous component containing δ. See kernel.tex, following lem:kernel."}]
+    },
+    {
+      "id": "joint-kernel",
+      "title": "The common kernel",
+      "statement": "For every ℚ[u]-module M and r ≥ 1, the kernel of M → M[1/u] ⊕ M/uʳM is uʳT.",
+      "status": "proved",
+      "evidence": [{"kind": "argument", "detail": "The kernel is T ∩ uʳM. If x = uʳy and uⁿx = 0, then uⁿ⁺ʳy = 0. The reverse inclusion is immediate. See kernel.tex, lem:kernel."}]
+    },
+    {
+      "id": "torsion-vanishing",
+      "title": "The geometric torsion calculation",
+      "statement": "In the geometric module in this exercise, the component of uT in the degree of δ is zero.",
+      "status": "unresolved",
+      "next": "Use a presentation or filtration of the geometric group to compute this component. A surviving component makes the value of δ inside it the next question."
+    }
+  ]
+}

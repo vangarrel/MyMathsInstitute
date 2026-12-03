@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=30mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{lemma}{Lemma}
+\begin{document}
+\begin{center}
+{\Large Recovering a class before localisation}\\[4pt]
+{\small A model problem for an enumerative comparison}
+\end{center}
+
+Suppose the difference of two proposed virtual pushforwards defines
+a homogeneous class \(\delta\) in a graded \(\mathbb Q[u]\)-module \(M\).
+Take as hypotheses that localisation at \(u\) and reduction modulo \(uM\)
+both send \(\delta\) to zero. What would allow these two comparisons
+to prove the original equality?
+
+\begin{lemma}\label{lem:kernel}
+Let \(M\) be any \(\mathbb Q[u]\)-module and \(T=\{x\in M\mid
+u^n x=0\text{ for some }n\geq 0\}\). For every \(r\geq 1\),
+\[
+ \ker\bigl(M\longrightarrow M[1/u]\oplus M/u^r M\bigr)=u^rT .
+\]
+\end{lemma}
+\begin{proof}
+The kernel is \(T\cap u^rM\). If \(x=u^ry\) lies in \(T\), choose \(n\)
+with \(u^nx=0\). Then \(u^{n+r}y=0\), so \(y\in T\).
+The reverse inclusion follows from \(u^rT\subseteq T\).
+\end{proof}
+
+Taking \(r=1\) places the given class in \(uT\). Thus the vanishing
+of \((uT)_{\deg\delta}\) suffices for the desired equality. If \(M\)
+is finitely generated, its submodule \(T\) is finitely generated over
+the Noetherian ring \(\mathbb Q[u]\). Some \(r\geq1\) then kills \(T\)
+by \(u^r\). At such an order a new comparison modulo \(u^rM\), together
+with the given localisation, would also settle the question.
+
+\paragraph{Failure of the unrestricted deduction.}
+\label{ex:torsion}
+In \(M=\mathbb Q[u]/(u^2)\) take \(\delta=u\). It is nonzero, it lies in
+\(uM\), and \(u\delta=0\). Both tests therefore return zero. This example
+refutes the deduction for general modules. Deciding the fate of a
+particular virtual class requires information about its actual module
+or a direct geometric comparison.
+\end{document}

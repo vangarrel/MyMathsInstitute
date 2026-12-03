@@ -1,0 +1,42 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{@@TITLE@@: Integrated Mathematical Synthesis}
+\author{@@ROOT_AGENT_NAME@@, Discovery Proofs Root}
+\date{@@DATE@@}
+
+\begin{document}
+\maketitle
+
+\section{Original problem and exact current goal}
+@@GOAL@@
+
+\section{Verified mathematical statements}
+ @@VERIFIED_STATEMENTS@@
+
+\section{Complete proofs and dependencies}
+Copy every accepted proof's complete marker-delimited audited payload here byte-for-byte. The programme gate verifies exact payload coverage.
+
+ @@COMPLETE_PROOFS@@
+
+\section{Relation to the original problem}
+ @@TARGET_RELATION@@
+
+\section{Unresolved frontier and status}
+ @@FRONTIER@@
+
+\end{document}

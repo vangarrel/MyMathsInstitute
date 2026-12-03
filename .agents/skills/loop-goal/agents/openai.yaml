@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loop Goal"
+  short_description: "Clarify goals, then loop to proof"
+  default_prompt: "Use $loop-goal to run measured experiments against explicit success criteria with proportionate records and reproducible evidence."

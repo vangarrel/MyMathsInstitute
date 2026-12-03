@@ -1,0 +1,6 @@
+interface:
+  display_name: "Labyrinth Exploration in Geometry"
+  short_description: "Map proof dependencies and open comparisons in geometry"
+  default_prompt: "Use $labyrinth-exploration to reconstruct the proof frontier from this project and identify the comparison that would settle the main question."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,53 @@
+# From a question to a first research session
+
+## Open the files
+
+Download and extract the [ZIP](https://github.com/vangarrel/MyMathsInstitute/archive/refs/heads/main.zip). Open the folder containing `README.md`, `prompts` and `examples` as a local project in your assistant. For a Git checkout the equivalent commands are
+
+```sh
+git clone https://github.com/vangarrel/MyMathsInstitute.git
+cd MyMathsInstitute
+```
+
+Codex reads project skills in `.agents/skills`. To check discovery, open a fresh chat in this folder and ask it to locate the project copy of `$compare-enumerative-series`. Its path should end in `.agents/skills/compare-enumerative-series/SKILL.md`. You can also ask it to read that file by path. The dot at the start of `.agents` can make the folder invisible in a file browser. [Codex skills guide](https://developers.openai.com/codex/skills/)
+
+In another assistant with local file access, give it the path of the skill you want. In a chat with uploads, attach the prompt, the selected `SKILL.md`, any supporting pages needed for that question, and the mathematical sources you intend to share. A text-only conversation can work through the mathematics. Running a script or inspecting a local manuscript requires access to that file and the appropriate tool.
+
+## Choose a problem small enough to steer
+
+For a first session, try the question on the [front page](../README.md#try-one-calculation). For your own work, make a local copy of the [short brief](../prompts/research-brief.md) as `GOAL.md` and give the assistant one statement, its hypotheses and a test that could change your mind. For instance,
+
+> Over a field k, consider the rational map from the projective plane given by [yz : zx : xy]. Determine the image on k-points of its domain of definition. Account for the coordinate lines. This round is settled by an argument valid over every field. Work solo and write the proof in chat.
+
+For an enumerative problem, a brief might read
+
+> My draft compares the contribution of a decorated tropical type with a coefficient in the logarithm of a wall function. Read the definitions and the proposed comparison in the attached draft. Write the required equality, name its two sides and trace the first unsupported implication. A precise obstruction is a sufficient result for this round.
+
+## Use the full prompt
+
+Open the [research template](../prompts/agentic-maths-research-template.md). Copy the part **below the horizontal rule** into a new chat. Fill in its research-brief table, or point that table to your completed `GOAL.md`. Give precise paths or attach the authoritative sources. Review the settings before sending the prompt.
+
+| Setting | A useful first choice | When to change it |
+| --- | --- | --- |
+| Deliverable | One proof or obstruction in chat | Ask for a TeX article and compiled PDF when you want a manuscript. |
+| Agents and resources | Solo, one fifteen-minute round, hand calculations | For independent approaches, choose a team limit and a round cap. A fresh review needs an agent or human reader who has yet to see the discussion. |
+| Lean and computation | Omit Lean and heavy jobs | For a formal milestone, name the declaration and provide the project's pinned toolchain. For a heavy computation, identify your scheduler or resource wrapper and its limits in the brief. |
+| Git and sharing | Local edits in the named project | Specify the destination and branch when you want to share or push work. |
+
+The template gives `prove/scripts/slot.py` as an example of a machine-specific resource wrapper. Supply the actual command used on your machine if you have one. With the first-session settings above, every step can be done by hand.
+
+## Keep a record you can return to
+
+The project chat, called the **Elephant** in the template, keeps track of hypotheses and decisions. A **Goldfish** is a fresh reader given the precise question, definitions and a frozen proof or brief. Ask that reader to identify the first implication they cannot justify. If your assistant has no independent readers, you can give the same packet to a colleague. Record who read which version and what they actually checked.
+
+Put a short statement and its current status in your project record. For example, “The constant-term formula holds for all degrees by the exponent count. The comparison with the quantum period uses the cited toric formula.” When a proof breaks, save the line where it breaks and what would repair it. For a longer project the template supplies claim and approach ledgers.
+
+To resume, open a chat in the same research folder and send
+
+> Read GOAL.md, the latest checkpoint and the record of approaches tried. Restate our question, the strongest established result and the first open implication. Take the next step we agreed.
+
+## Use the collection with an existing manuscript
+
+You can keep the kit beside the manuscript and point the assistant to the relevant files in both folders, if it has access to both. For automatic Codex discovery in the manuscript's project, copy the individual folders inside `.agents/skills` to that project's `.agents/skills`. Preserve their names and their sibling layout so the cross-references resolve. If the project already has a skill with the same name, choose the version you intend to use. Keep its existing `AGENTS.md` and copy in any working conventions you want.
+
+Copy `prompts/` and, for offline access to the EGM text and reviewer roles, `third_party/egm/`. Carry over the licences when redistributing a copy. The [catalogue](skills.md) links the five EGM skills used in the template and explains how to invoke them.

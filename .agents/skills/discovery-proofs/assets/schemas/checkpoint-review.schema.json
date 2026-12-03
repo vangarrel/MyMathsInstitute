@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Discovery Proofs Mathematical Milestone Review",
+  "type": "object",
+  "required": ["schema_version", "proposal_id", "round", "milestone_assessments", "kill_criteria_evaluation", "decision", "resource_action", "reviewed_by"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "proposal_id": {"type": "string", "pattern": "^RP[0-9]{4,}$"},
+    "round": {"type": "integer", "minimum": 1},
+    "milestone_assessments": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["milestone", "status", "evidence"], "properties": {
+      "milestone": {"type": "string", "minLength": 8},
+      "status": {"enum": ["achieved", "partial", "failed", "blocked"]},
+      "evidence": {"type": "string", "minLength": 12}
+    }}},
+    "kill_criteria_evaluation": {"type": "string", "minLength": 20},
+    "decision": {"enum": ["continue", "expand", "close"]},
+    "resource_action": {"enum": ["maintain", "increase", "decrease", "terminate"]},
+    "next_checkpoint_trigger": {"type": ["string", "null"]},
+    "reviewed_by": {"type": "array", "minItems": 2, "uniqueItems": true, "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openai.local/discovery-proofs/verdict.schema.json",
+  "title": "Discovery Proofs Hash-Bound Critic Verdict",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "statement_id",
+    "canonical_proof_hash",
+    "consensus",
+    "fresh_critic",
+    "fresh_critic_agent",
+    "fresh_critic_independent",
+    "canonical_author",
+    "author_teams",
+    "critic_teams",
+    "fatal_findings_open",
+    "major_findings_open",
+    "source_scope_passed",
+    "formal_requirements_passed",
+    "source_hashes"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "statement_id": {"type": "string", "pattern": "^S[0-9]{4,}$"},
+    "canonical_proof_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "consensus": {"enum": ["accept", "revise", "reject", "pending"]},
+    "fresh_critic": {"enum": ["accept", "reject", "pending"]},
+    "fresh_critic_agent": {"type": ["string", "null"]},
+    "fresh_critic_independent": {"type": "boolean"},
+    "canonical_author": {"type": ["string", "null"]},
+    "author_teams": {"type": "array", "minItems": 2, "items": {"type": "string"}},
+    "critic_teams": {"type": "array", "minItems": 2},
+    "fatal_findings_open": {"type": "array"},
+    "major_findings_open": {"type": "array"},
+    "source_scope_passed": {"type": "boolean"},
+    "formal_requirements_passed": {"type": "boolean"},
+    "source_hashes": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+  },
+  "additionalProperties": true
+}

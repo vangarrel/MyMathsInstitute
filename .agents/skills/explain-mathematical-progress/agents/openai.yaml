@@ -1,0 +1,12 @@
+interface:
+  display_name: Explain Mathematical Progress
+  short_description: Explain discoveries and their critical ideas
+  default_prompt: Use $explain-mathematical-progress to explain how this work advances
+    mathematical understanding and which ideas were critical.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

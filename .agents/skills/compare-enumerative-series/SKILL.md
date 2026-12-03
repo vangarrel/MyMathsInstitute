@@ -1,0 +1,16 @@
+---
+name: compare-enumerative-series
+description: "Compare mirror periods, wall functions and curve-counting generating series when coordinates, coefficient extraction or an all-degree identity are in question."
+---
+
+# Compare enumerative series
+
+Write the proposed identity with two named series and the maps into a common ring. Keep the original grading visible. For example, curve degree, anticanonical degree and contact order can give different exponents for the same term. Specify the completion, coefficient ring and any localisation that the proposed operations use.
+
+Follow the operation that actually changes the coefficients. Regularisation of a quantum period multiplies by a factorial in the chosen grading. A logarithm extracts connected contributions when the theory supplies the exponential formula. A multiple-cover expansion requires its stated weights and the divisibilities of the curve class. For a wall function keep its logarithm, lattice index and automorphism convention attached to the source formula. [Wall factors and decorated counts](../labyrinth-exploration/references/geometric-comparisons.md#mirror-symmetry)
+
+A substitution has a direction. Over a field, a formal coordinate at the origin has zero constant term and an invertible linear term. A substitution such as $z=t^r$, $r>1$, is an injective pullback to a ramified parameter. If the proposed substitution moves the expansion point, justify re-expansion in the new local parameter, for example from a rational function for each curve class. Identify the geometric reason for a proposed mirror coordinate. If several variables have been specialised, determine which original coefficients the specialisation detects. When a contraction sends a curve monomial to one, check which completed ring admits that map. [Expanding at a different point](references/worked-comparisons.md#expanding-at-a-different-point) · [Contracting a curve class](references/worked-comparisons.md#contracting-a-curve-class)
+
+Choose an argument that could decide the identity. A lattice relation can give a coefficient formula in every degree. A common differential operator works when both series satisfy it in the same coordinate and the supplied data determine a unique solution in the specified space. Derive the coefficient recurrence and check the indices at which its leading coefficient vanishes. Equality in every quotient of a cofinal filtration gives equality when the completion is separated. For a finite computation, report the degrees determined and any proved bound that makes them sufficient. When a wall sequence agrees with a polynomial only at large contact, keep the exceptional coefficients in its generating series. [Worked comparisons](references/worked-comparisons.md) · [Exceptional contact orders](references/worked-comparisons.md#exceptional-contact-orders)
+
+State exactly which series or coefficients agree and which geometric identification supplies their enumerative meaning. If the argument passes through virtual cycles, give the specific pullback or pushforward to the [virtual-class audit](../audit-virtual-class-comparisons/SKILL.md) when that step belongs to the request. A manuscript review or research map can use the series calculation at its existing proof step.

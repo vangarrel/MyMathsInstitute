@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Discovery Proofs Round Proposal Registry",
+  "type": "object",
+  "required": ["schema_version", "problem_id", "proposals"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "problem_id": {"type": "string"},
+    "proposals": {"type": "array", "items": {"type": "object", "required": ["proposal_id", "primary_family_id", "goal_version", "goal_sha256", "proposal_sha256", "internal_variants", "status"], "properties": {
+      "proposal_id": {"type": "string", "pattern": "^RP[0-9]{4,}$"},
+      "primary_family_id": {"type": "string", "pattern": "^F[0-9]{4,}$"},
+      "goal_version": {"type": "integer", "minimum": 1},
+      "goal_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "proposal_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "status": {"enum": ["proposed", "reviewed", "selected", "launched", "retired"]},
+      "internal_variants": {"type": "array", "minItems": 2}
+    }, "additionalProperties": true}}
+  },
+  "additionalProperties": true
+}

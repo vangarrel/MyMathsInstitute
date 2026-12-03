@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Discovery Proofs Typed Cross-Pollination Registry",
+  "type": "object",
+  "required": ["schema_version", "problem_id", "packets"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "problem_id": {"type": "string"},
+    "packets": {"type": "array", "items": {"type": "object", "required": ["packet_id", "source_round", "source_team", "source_agent", "target_round", "target_team", "object_type", "artifact_path", "artifact_sha256", "exact_assumptions", "evidence_status", "claimed_change", "falsification_test", "status"], "properties": {
+      "packet_id": {"type": "string", "pattern": "^CP[0-9]{4,}$"},
+      "source_round": {"type": "integer", "minimum": 1},
+      "target_round": {"type": "integer", "minimum": 1},
+      "artifact_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "evidence_status": {"enum": ["proved", "cited", "computed", "conjectural", "refuted"]},
+      "status": {"enum": ["pending_evaluation", "evaluated"]},
+      "evaluation": {"type": ["object", "null"]}
+    }, "additionalProperties": true}}
+  },
+  "additionalProperties": true
+}

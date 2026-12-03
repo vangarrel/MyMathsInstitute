@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{@@TITLE@@}
+\author{Discovery Proofs}
+\date{@@DATE@@}
+
+\begin{document}
+\maketitle
+
+\section{Problem and exact theorem}
+@@TARGET_STATEMENT@@
+
+\section{Definitions and hypotheses}
+@@DEFINITIONS@@
+
+\section{Proof architecture}
+@@DEPENDENCY_MAP@@
+
+\section{Proof}
+@@PROOF_BODY@@
+
+\section{Source scope, verification, and provenance}
+@@SOURCE_SCOPE@@
+
+\bibliographystyle{alpha}
+\bibliography{references}
+\end{document}

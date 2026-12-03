@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "proposal_id": "RP0001",
+  "round": 1,
+  "milestone_assessments": [
+    {"milestone": "@@MILESTONE@@", "status": "failed", "evidence": "@@EVIDENCE@@"}
+  ],
+  "kill_criteria_evaluation": "@@KILL_CRITERIA_EVALUATION@@",
+  "decision": "close",
+  "resource_action": "terminate",
+  "next_checkpoint_trigger": null,
+  "reviewed_by": ["@@ROOT_AGENT@@", "@@ROUND_ORCHESTRATOR@@"]
+}

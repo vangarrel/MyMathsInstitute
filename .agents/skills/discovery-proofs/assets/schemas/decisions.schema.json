@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openai.local/discovery-proofs/decisions.schema.json",
+  "title": "Discovery Proofs Round Decision",
+  "type": "object",
+  "required": ["schema_version", "round", "disposition", "target_solved", "accepted_statement_ids", "reason"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "round": {"type": "integer", "minimum": 1},
+    "disposition": {"enum": ["solved", "promote_progress", "promote_negative_progress", "continue", "blocked"]},
+    "target_solved": {"type": "boolean"},
+    "accepted_statement_ids": {"type": "array", "items": {"type": "string", "pattern": "^S[0-9]{4,}$"}},
+    "solution_statement_id": {"type": ["string", "null"], "pattern": "^S[0-9]{4,}$"},
+    "reason": {"type": "string", "minLength": 10},
+    "root_evaluation": {
+      "type": "object",
+      "required": ["evaluated_by", "verdict", "summary", "relation_to_original_problem", "relation_to_current_goal", "frontier_change", "limitations"],
+      "properties": {
+        "evaluated_by": {"type": "string", "minLength": 1},
+        "verdict": {"enum": ["decisive", "substantial", "useful_but_local", "orthogonal", "superseded"]},
+        "summary": {"type": "string", "minLength": 20},
+        "relation_to_original_problem": {"type": "string", "minLength": 20},
+        "relation_to_current_goal": {"type": "string", "minLength": 20},
+        "frontier_change": {"type": "string", "minLength": 20},
+        "limitations": {"type": "string", "minLength": 10}
+      },
+      "additionalProperties": false
+    },
+    "diversity_exception": {"type": ["object", "null"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"disposition": {"enum": ["solved", "promote_progress", "promote_negative_progress"]}}},
+      "then": {"required": ["root_evaluation"]}
+    }
+  ],
+  "additionalProperties": true
+}
