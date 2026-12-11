@@ -40,3 +40,7 @@ Promote only the exact supported scope: every essential dependency is proved or 
 Continue while a concrete new route, test, or repair remains within the task's constraints. At a resource boundary or when no justified next step remains, save the mathematical work and precise frontier. Closing a work session does not resolve an open research target.
 
 Deliver the requested proofs, counterexamples, formal sources, or manuscript. State what is proved, conditional, refuted, and unresolved, its relation to the target, review status, Lean coverage, and novelty limits. Use `write-rising-sea-mathematics` for exposition; requested TeX/PDF needs an actual build and proportionate visual verification. Build status stays separate from theorem status.
+
+## Acknowledgement
+
+The `discover-prove-math` skill draws on [Proof Council](https://github.com/eth-sri/proof-council) for its approach to developing proofs through independent authorship and critique.
