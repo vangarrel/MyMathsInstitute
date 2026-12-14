@@ -13,6 +13,8 @@ PROJECT_SKILLS = ROOT / ".agents" / "skills"
 OPTIONAL_SKILLS = ROOT / "optional-skills"
 EGM = ROOT / "third_party" / "egm"
 TEMPLATE = ROOT / "prompts" / "agentic-maths-research-template.md"
+BRIEF = ROOT / "prompts" / "research-brief.md"
+OPENING = ["labyrinth-exploration", "moonshot-math-research", "discover-hidden-math-structure"]
 
 
 def check_entry(path):
@@ -43,8 +45,19 @@ def check_local_links(documents):
                 raise ValueError(f"{doc.relative_to(ROOT)} links to missing {link.path}")
 
 
+def check_opening(path, source):
+    """Check the first sequence of opening skills, allowing later references."""
+    names = re.findall(r"`([a-z][a-z-]+)`", source)
+    opening = [name for name in names if name in OPENING][:len(OPENING)]
+    if opening != OPENING:
+        raise ValueError(f"{path.name} must begin research with {', '.join(OPENING)} in order")
+
+
 def main():
     template = TEMPLATE.read_text(encoding="utf-8")
+    check_opening(TEMPLATE, template)
+    check_opening(BRIEF, BRIEF.read_text(encoding="utf-8"))
+    print("Checked the three opening skills in both research prompts.", flush=True)
     names = sorted(set(re.findall(r"`((?:egm:)?[a-z]+(?:-[a-z]+)+)`", template)))
     if not names:
         raise ValueError("No skill references found in the research prompt")
@@ -69,7 +82,7 @@ def main():
                  "skills/egm-draft/references/design_doc.md", "LICENSE"):
         if not (EGM / path).is_file():
             raise ValueError(f"Missing EGM resource: {path}")
-    guides = [ROOT / "README.md", ROOT / "THIRD_PARTY.md", *ROOT.glob("docs/*.md"),
+    guides = [ROOT / "AGENTS.md", ROOT / "README.md", ROOT / "THIRD_PARTY.md", *ROOT.glob("docs/*.md"),
               *ROOT.glob("prompts/*.md"), *ROOT.glob("examples/*/*.md"),
               *PROJECT_SKILLS.rglob("*.md"), *OPTIONAL_SKILLS.glob("*/SKILL.md")]
     check_local_links(guides)

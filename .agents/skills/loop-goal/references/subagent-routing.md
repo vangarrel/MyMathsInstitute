@@ -25,6 +25,8 @@ When delegation is authorised, use specialists for concrete independent work bas
 
 ## Prompt Discipline
 
+For mathematics, include the [radical honesty instruction](../../discover-prove-math/references/research-loop.md#radical-honesty-between-agents). Keep independent work isolated until its first report. Then have the agents exchange the objection and response directly or relay both sides where permitted. If neither is possible, report the missing reply. Record the recheck or remaining gap.
+
 Use `scripts/prepare_subagent_prompt.py` when possible. Give each subagent:
 
 - Current loop folder.

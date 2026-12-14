@@ -73,6 +73,8 @@ Use lowercase alphanumeric segments joined by hyphens, e.g. `thm-comparison`, `a
 
 Use exact mathematical locators such as `Theorem A; label thm:main`, `Section 3, standing assumptions`, or `Proof of Proposition 4.2, paragraph beginning ...`. Include page numbers when useful. A paper URL alone does not locate a result. Never invent a locator in an unavailable text; identify the citation in the main paper instead and explain what has not been read.
 
+Use the [source record](source-records.md) on the sources page. Give the project uses of recurring results beside their proof steps, with links back to the relevant file and label. For an update, record version changes and affected claims on the review page. Retain the existing manifest schema.
+
 Use short faithful quotations and precise paraphrases with links. Keep assistant explanations distinguishable from source claims. Record a source hash when convenient in the source page, but do not mistake a hash or an agent review flag for a check of mathematical meaning.
 
 ## Manifest schema

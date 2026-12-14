@@ -1,5 +1,16 @@
 # Round Selection and Milestone Protocol
 
+## Before choosing a route
+
+Start with `labyrinth-exploration`, then `moonshot-math-research`, then `discover-hidden-math-structure`. If working from an isolated copy, follow the same steps here and disclose unavailable skills.
+
+1. Recover the target, shared dependencies, failed approaches and the earliest missing implication. Use the existing goal and approach registry.
+2. Generate competing mechanisms. Try a small example, source check or risky deduction for each serious alternative within the agreed remit. Record prediction, actual test, witness, assessment, lesson and condition for reopening. An unrun idea remains a proposal.
+3. Reproduce a revealing example, explain the mechanism and test a prediction on a different case.
+4. Compare evidence before committing to sustained proof. State the new insight, the strongest objection, the leading route and the next lemma. Ask for feedback on a material choice. If nothing distinguishes the options, improve the test or report what is missing.
+
+These early checks leave the proposal and endorsement requirements intact. Where a test requires a native round, use the normal gate and keep different primary mechanisms in separate rounds. Do not disclose favoured routes to blind workers.
+
 ## Unit of a round
 
 One round tests one primary mathematical mechanism, represented by one `approach_registry.json` family. A round may run several internal variants of that mechanism, but a second primary mechanism belongs in a separate concurrent round. Diversity is global across active rounds; independence and role diversity are local within each round.

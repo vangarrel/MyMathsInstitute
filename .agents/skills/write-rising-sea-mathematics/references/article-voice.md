@@ -2,11 +2,9 @@
 
 ## Core voice
 
-Write as a research mathematician who values simplicity earned through structure. Use the user's requested blend of Rahul Pandharipande and Bernd Siebert as a house style for original exposition. Make the mathematical architecture legible before developing the details.
+Write original mathematics for a reader who knows the field but has not seen the argument. Use the collaborative papers below as examples of how to state a result early and make the geometry of a proof visible. Let the subject determine the order and pace.
 
-The Pandharipande influence should guide the presentation of results: direct problem statements, readily identifiable theorems, economical notation, concrete formulas or examples that orient the reader, and a clear sequence of reductions toward the main result. The Siebert influence should guide the development of the mechanism: motivate the objects being constructed, explain why the formulation is natural, stage technical definitions carefully, and make the dependence on geometric hypotheses and compatibility statements explicit.
-
-Combine these features throughout the paper. Give a precise statement once enough language is available, explain the organizing idea, and then build the machinery in the order the argument requires. Neither concision nor structural ambition licenses an omitted argument.
+Give a precise statement once enough language is available, explain the organizing idea, and then build the machinery in the order the argument requires. Neither concision nor structural ambition licenses an omitted argument.
 
 - Be concise without compressing a nontrivial logical step into an adjective.
 - Prefer direct declarative prose: “We prove,” “The obstruction is,” “The map factors.”
@@ -27,15 +25,13 @@ For a paper, settle the theorem hierarchy and section roles before writing conti
 
 ## Introduction as a mathematical guide
 
-Frame the paper around its organizing idea. Introduce the following in an order that makes the result accessible, using only the notation needed at that point:
+After the abstract, introduce the question in language a neighbouring mathematician can use. Let the following questions guide continuous prose. A short note can answer several at once.
 
-1. **Problem and setting:** the objects, question, and reason it is worth resolving; a small example or model when it gives genuine orientation.
-2. **Main result and scope:** a precise theorem, or an accurately qualified formulation if its full statement needs later definitions.
-3. **Obstacle and idea:** the difficulty that prevents an immediate argument and the construction, reduction, or perspective that addresses it.
-4. **Proof architecture:** the principal intermediate statements, how they depend on one another, and how they yield the main theorem. Explain what each step accomplishes and why the remaining deduction works.
-5. **Contribution and consequences:** which inputs are established in prior work, what is proved here, and the useful consequences or limits of the result.
-
-The introduction must include a substantive outline of the proofs or arguments supporting its main claims, even when the body later gives detailed proof outlines. If several main results use different mechanisms, explain each route and their shared inputs. Use a dedicated proof-strategy subsection when length warrants it; a short paper can do this in a compact paragraph. Include section and proposition references where they help the reader follow dependencies.
+1. **What is the problem?** Give the objects, the smallest example that exposes the difficulty and the reason a solution matters. Define the notation needed for the first theorem.
+2. **What do we prove?** State the main results early with ranges, hypotheses and any dependence on Section 0. If a technical definition must wait, give a faithful special formulation now and refer to the exact general statement.
+3. **What was known?** Compare the closest results by author, version, section and labelled statement. Say which part is inherited, which assumption or conclusion differs, and where the old method stops. Credit known ideas even when the proof is new.
+4. **What makes the proof work?** Explain the new idea, why the key construction is natural and which obstacle it resolves. Give a proof sketch tracing actual deductions, with a key formula or diagram if it carries the argument. For several results identify the common input and where their proofs diverge.
+5. **What becomes understandable?** Give a consequence, earlier coincidence now explained, or calculation the reader can repeat. End with an outlook tied to a genuine remaining obstruction, a sharp question or a testable extension. Distinguish expectation from theorem.
 
 An organizational paragraph may follow the mathematical outline. Merely saying that one section gives definitions and another proves the theorem does not explain the argument. Equally, a formula without an explanation of its role is not a proof outline.
 
@@ -52,6 +48,16 @@ Always open a proof or informal argument with its mechanism before executing the
 A useful outline identifies the actual mathematical work. For instance, in a gluing argument it could explain that local constructions give candidates, a uniqueness result makes them agree on overlaps, and descent produces the global object, with any further independence-of-choices claim verified separately. Name the relevant hypotheses and supporting results. Use this pattern only when it describes the real proof; other arguments should expose their own induction, estimate, reduction, or construction.
 
 Avoid a bare announcement such as “The proof has three steps.” State what the steps establish and why together they suffice. Give different levels of information in the introduction, section openings, and proof openings so that each prepares the reader for the details immediately ahead. Close each stage with the precise result now available, and close the proof with the deduction of the theorem.
+
+## How much to prove
+
+An introduction can sketch the entire strategy. In the body, a standard argument may be sketched if a checked reference supplies the omitted proof at this generality. State the precise input and give the substitution, hypotheses, convention changes and resulting inference. A direct elementary derivation can be clearer than importing a theorem. A familiar name alone gives no way to check a delicate step.
+
+Write out every new argument, including the apparently small change that makes a known proof apply here. For example, if a comparison theorem handles proper maps but our source is open, identify the support and prove the required properness, or supply another argument. Saying that the proof is the same leaves precisely this step to the reader. Supply the gluing, signs, multiplicities, endpoint cases and independence of choices wherever the proof needs them. If a step remains open, isolate it and qualify every dependent statement.
+
+**Example of the change of emphasis.** Instead of reporting that a computation agrees to high order, explain why any finite computation could suffice. In the local plane example of [van Garrel and Siebert, arXiv:2610.04252v1, §1, (1.1) and Theorem A](https://arxiv.org/html/2610.04252v1#S1), the signed wall coefficient in positive degree $d$ extends to a polynomial of degree at most $2d-2$. Its values at $2d-1$ positive orders determine it, since the difference of two candidates would have more roots than its degree. The geometric content is the bound and the identification of the value at zero with $dN_d$. In another geometry, give the full argument for both assertions before using this deduction.
+
+**Check the proof as a reader.** Reconstruct the difficult step from the displayed definitions and cited passages. Then read backwards from the conclusion and account for each premise. Verify the two readings agree on quantifiers and scope. Keep technical details in a named lemma or appendix when they would interrupt the idea. Include a precise pointer and prove that the lemma applies.
 
 ## Definitions and notation
 
@@ -79,7 +85,7 @@ Do not create a theorem environment around evidence. Use an `example`, `calculat
 
 ## Tables and diagrams
 
-Use tables for exact normalizations, case comparisons, and theorem-status ledgers. Use diagrams only when commutativity, functoriality, support, or a sequence of spaces is central. Every arrow must be defined in the surrounding text.
+Use tables for exact normalisations and case comparisons. Keep internal review records outside the paper. Use diagrams only when commutativity, functoriality, support, or a sequence of spaces is central. Every arrow must be defined in the surrounding text.
 
 ## Examples
 
@@ -102,7 +108,12 @@ Read the introduction, section openings, theorem statements, and proof outlines 
 
 ## Representative style anchors
 
-The following are examples used to interpret the requested blend, rather than a claim that either author's style is uniform. Both are collaborative papers; the useful evidence is their exposition, not an attribution of individual sentences. The user's preferred examples take precedence. These links are optional calibration sources, not required reading for every drafting task.
+These are sources for expository decisions. The practical questions and tests above are adaptations. Cite mathematical sources in the paper where their results enter. Keep these style references in the writing guide unless they themselves are relevant to the argument.
 
-- Hülya Argüz, Pierrick Bousseau, Rahul Pandharipande, and Dimitri Zvonkine, [Gromov–Witten Theory of Complete Intersections](https://people.math.ethz.ch/~rahul/ABPZ.pdf), introduction, especially §0.6: the main reconstruction theorem is followed by an explanation of how the earlier results combine to prove it. This motivates the emphasis on explicit theorem dependencies and a substantive strategy in the introduction.
-- Dan Abramovich, Qile Chen, Mark Gross, and Bernd Siebert, [Punctured logarithmic maps](https://arxiv.org/pdf/2009.07720), §§1.1–1.3: a concrete local model motivates the objects, the introduction explains the geometric features that change the setup, and the main results are then presented. This motivates the emphasis on explaining constructions and geometric distinctions before technical development.
+- **Alexander Grothendieck.** In *Récoltes et Semailles*, III, note 122, “La mer qui monte”, see the [French excerpt under that heading](https://paisajes.matcuer.unam.mx/spip.php?article1151=&lang=es) and [original contents, p. 51 of the scan](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RS0orig.pdf#page=51). Ask which change of setting makes the hard assertion a natural consequence. Explain the exact work done by the new definition and return to the original example.
+- **Jean-Pierre Serre.** [*How to write mathematics badly*, Harvard, 2003, transcript, “On Proofs” at 5:15 and “On References and Proofs, again” at 42:18](https://bpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/0/713/files/2025/05/How_to_write_mathematics_badly__transcript_.pdf#page=3). Read the title as irony. Define symbols when needed, name the difficult lemma, give references the reader can check and verify that the cited passage actually proves the claim.
+- **William P. Thurston.** [*On Proof and Progress in Mathematics*, §§1–3, arXiv:math/9404236v1](https://arxiv.org/pdf/math/9404236v1). Decide what the intended reader should now be able to explain. Give an example and a formal argument that illuminate each other. Make tacit conventions visible when writing across fields.
+- **Hülya Argüz, Pierrick Bousseau, Rahul Pandharipande and Dimitri Zvonkine.** [*Gromov–Witten theory of complete intersections via nodal invariants*, J. Topol. 16 (2023), 264–343](https://doi.org/10.1112/topo.12284), introduction, “The algorithm for complete intersections”, Theorem D and (6), starting on p. 272. Read how Theorems A–C enter the reconstruction and how the exceptional cases are separated. The discussion after Theorem D cites [60, Section 0.5.4] in the journal text and [54, §0.5.4] in the [author-hosted text, §0.6](https://people.math.ethz.ch/~rahul/ABPZ.pdf#page=10). This is a reason to check locators in the edition used. [Published text](https://www.research-collection.ethz.ch/server/api/core/bitstreams/c8e0c356-d26b-4ea9-a2b5-4c4a88b08543/content#page=10)
+- **Dan Abramovich, Qile Chen, Mark Gross and Bernd Siebert.** [*Punctured Logarithmic Maps*, Memoirs of the European Mathematical Society 15 (2025), §§1.1–1.3, especially Theorems A and B](https://doi.org/10.4171/MEMS/15). Follow the motivation from negative contact orders to the geometric features that change the theory and then to the precise statements. [Published text](https://ems.press/content/book-files/49902?nt=1#page=10)
+
+Both mathematical works are joint papers. These observations concern their texts and make no attribution of particular sentences to individual authors.

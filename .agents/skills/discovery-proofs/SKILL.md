@@ -9,11 +9,21 @@ Use this explicitly requested portfolio workflow for durable, parallel mathemati
 
 ## Mathematical work
 
-The root owns the exact goal, route selection, resource limits, promotion, and final status. Infer definitions and scope from the request and sources; ask only about choices that materially change the mathematics. Alternatives remain labelled branches until adopted. Use the smallest record that preserves the programme's exact claims, evidence, failed routes, and frontier.
+The root coordinates the agreed goal, route selection, resources, promotion and final status. Start a new programme with a short interview about the intended discovery, precise success criterion, constraints and decisions the researcher wants to keep. Use the supplied definitions and scope. Clarify unresolved choices one at a time, reflect the answers in the brief and reuse them on resumption. Alternatives remain labelled branches until adopted. Use the smallest record that preserves the programme's exact claims, evidence, failed routes, and frontier.
+
+Follow the [research conversation](references/round-orchestration.md#research-conversation) in the parent chat. Announce actual teams and assignments as they form or change, report each team's work at the agreed intervals and send milestones promptly. Seek feedback before committing to a major change. Preserve the [goal history and confirmation](references/goal-update-protocol.md) when updating the target.
+
+**At the start of each new research task use `labyrinth-exploration`, then `moonshot-math-research`, then `discover-hidden-math-structure`.** After the interview, recover the dependencies and earlier failures, then try genuinely different mechanisms on small cases. Explain a revealing example and test a new prediction. Compare predictions, actual results, failed inferences and the first unresolved step before selecting a sustained route. Use the [portfolio rules](references/round-selection-protocol.md#before-choosing-a-route) for separate families. On resumption, use existing tests and update the comparison.
 
 The recurrent work is `literature <-> discovery <-> conjecture -> proof <-> critique -> synthesis`. Choose actual mechanisms, test precise internal variants, and give workers concrete mathematical tasks with separate write paths. Keep first routes independent, then share typed objects with hypotheses and provenance. Inherit model and reasoning settings; a role or historical name is a routing label, never authority. Add specialists only for useful independent work. The native archived protocol has minimum independence requirements; it does not require every roster role or a fixed large panel.
 
+Include [radical honesty between agents](references/agent-roster.md#radical-honesty-between-agents) in every brief. Preserve independent first attempts. Once exchange is allowed, have the agents question one another directly, answer and check repairs. Retain unresolved dissent.
+
 Register source applicability and exact statements before promotion. Distinguish proof, checked citation, exact finite certificate, experiment, and conjecture. A route that restates the original difficulty is `blocked_equivalent_strength`. A counterexample must meet every hypothesis of the statement it refutes. Assess novelty separately by closest sources, exact claimed difference, and dated search scope.
+
+For every route keep [the exact origins and uses](references/literature-protocol.md) of imported inputs, with version, section, result label and hypothesis checks. Maintain wikis for recurring papers. Link the [dated assessment of each attempt](references/portfolio-protocol.md) to the existing registry. Record failed, promising, neutral and fruitful outcomes separately from scheduling and native status codes. Preserve proposals as untested.
+
+Use the [author and critic checks](references/proof-critique-protocol.md) adapted from [ETH SRI ProofCouncil](https://github.com/eth-sri/proof-council) within the existing review gates. For a TeX article or research note include [Section 0 and auto-formalise the subsequent deductions](references/formal-compute-protocol.md). Treat bounded tasks as components of this work and record any gaps.
 
 ## Native programme resources
 

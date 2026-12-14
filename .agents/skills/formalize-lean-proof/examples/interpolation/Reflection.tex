@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{What three contact orders can tell us}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-3em}
+\begin{abstract}
+Let \(P\) be a polynomial of degree at most three. The values
+\(P(1),P(2),P(3)\) determine \(P(0)+P(4)\), although they determine
+neither summand separately.
+\end{abstract}
+
+\section*{Introduction}
+For the local plane, van Garrel and Siebert recover a closed
+invariant from the value at zero of a polynomial in the contact
+order \cite[\S 1, (1.1) and Theorem A]{vGS}. What can one recover
+when there is one sample too few?
+
+Consider a model in which we know the values at orders \(1,2,3\)
+and conjecture a degree bound of three. The sum of the values at
+\(0\) and \(4\) is already determined. Reflection about \(2\)
+cancels the odd part of the polynomial. The even part has only
+two coefficients, and the three samples determine both.
+This suggests asking which combinations of invariants a comparison
+requires before computing more contact orders.
+
+\setcounter{section}{-1}
+\section{Conventions and inputs}\label{sec:inputs}
+Fix a sequence \(w\colon\mathbb N\to\mathbb Q\), indexed from zero,
+and put \(u_n=n-2\). Our sole conjectural input for the chosen sequence is
+\begin{equation*}\tag{P}\label{eq:input}
+ \exists\,a,b,c,d\in\mathbb Q\quad
+ \forall n\in\mathbb N,\qquad
+ w_n=a+bu_n+cu_n^2+du_n^3 .
+\end{equation*}
+Both statements below are conditional on \eqref{eq:input}. The local
+plane motivates the question. No geometric identification is assumed.
+
+\section{The part fixed by reflection}
+\begin{theorem}\label{thm:sum}
+Under \eqref{eq:input}, \(w_0+w_4=4(w_1+w_3)-6w_2\).
+\end{theorem}
+\begin{proof}
+The symmetric sums are \(w_0+w_4=2a+8c\) and
+\(w_1+w_3=2a+2c\). Since \(w_2=a\), eliminating \(a\) and \(c\)
+gives the formula.
+\end{proof}
+
+\begin{proposition}\label{prop:loss}
+Even under \eqref{eq:input}, the three samples determine neither
+\(w_0\) nor \(w_4\) separately.
+\end{proposition}
+\begin{proof}
+For \(r\in\mathbb Q\) set
+\begin{equation}\label{eq:ambiguity}
+ v_n=w_n+r(u_n^3-u_n).
+\end{equation}
+The coefficients in \eqref{eq:input} become \(a,b-r,c,d+r\).
+The correction vanishes at \(u_n=-1,0,1\), while
+\(v_0=w_0-6r\) and \(v_4=w_4+6r\). Taking \(r=1\) proves both claims.
+\end{proof}
+
+\begin{thebibliography}{1}
+\bibitem{vGS} M. van Garrel and B. Siebert,
+\emph{From wall structures to closed mirror symmetry. The case of
+\(K_{\mathbb P^2}\). Renormalized periods over the positive real locus,
+closed Gromov--Witten invariants from wall functions, and tropical
+enumeration}, \href{https://arxiv.org/abs/2610.04252v1}{arXiv:2610.04252v1}.
+\end{thebibliography}
+\end{document}

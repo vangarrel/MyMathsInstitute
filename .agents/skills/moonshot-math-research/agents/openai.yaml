@@ -1,3 +1,4 @@
 interface:
   display_name: "Moonshot Maths Research"
   short_description: "Compare bold proof strategies with a decisive example"
+  default_prompt: "After Labyrinth, use $moonshot-math-research to try competing mechanisms and record failures. Take a revealing case to Discover Hidden Math Structure."

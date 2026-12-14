@@ -1,5 +1,7 @@
 # Proof Generation and Critique Protocol
 
+The [ETH SRI ProofCouncil author–critic workflow, lines 55–175](https://github.com/eth-sri/proof-council/blob/1fcd5e51df23a3e458048da8c3b51da3a739ca50/configs/workflows/author_critic.yaml#L55-L175) informs this local process. The author supplies the derivation. The continuing critic follows unresolved objections through each repair. A fresh reader independently reconstructs the assembled proof. Keep citation checks, computations, review outcomes and build results distinct.
+
 ## Universal proof-audit order
 
 Use this order for authors, team chairs, critics, repair agents, and the fresh referee:
@@ -20,7 +22,9 @@ Use this order for authors, team chairs, critics, repair agents, and the fresh r
 - `plausible`: substantial evidence but an essential argument is missing.
 - `conditional`: verified after adding an explicitly stated condition.
 - `unresolved`: no surviving proof or disproof.
-- `refuted`: exact counterexample, contradiction, failed formalization of the exact statement, or exact computation.
+- `refuted`: a checked counterexample meeting every hypothesis or a proof of the negation, including a verified exact computation when it suffices.
+
+A failed formalisation, timeout or missing library leaves that check incomplete. Record the specific failure separately. It cannot refute the claim.
 
 No essential claim in an accepted proof may be merely plausible or unresolved.
 
@@ -145,6 +149,8 @@ Then run a fresh referee with no access to team votes, author confidence, or pri
 If it rejects, the result is not accepted. If the proof changes, rerun it.
 
 ## Publication-level standard
+
+For research notes and articles state the main results, comparison with the closest literature, new idea, proof sketch, gain in understanding and outlook in the introduction. Cite the exact section and labelled result of the checked edition at each inference. Sketch a standard argument when that passage supplies it and its hypotheses hold here. Give the full proof of new steps and the transitions between them.
 
 An accepted proof should be suitable for expert scrutiny without relying on hidden chat context. In particular:
 

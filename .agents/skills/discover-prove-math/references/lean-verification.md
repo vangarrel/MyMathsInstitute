@@ -2,6 +2,8 @@
 
 ## Choose a useful formal target
 
+For TeX research articles and notes the default target is [all deductions after Section 0](../../formalize-lean-proof/references/section-zero.md). Use the guidance below to choose the order of work and any explicitly bounded task. Preserve the full target and record all missing connections.
+
 Use Lean when an essential claim can be faithfully encoded with available foundations in a reasonable part of the task budget. Suitable targets often include algebraic identities, finite combinatorics, order arguments, exact recurrences, and analytic lemmas close to existing library definitions. Bounded means a tractable formal task, not necessarily a finite mathematical domain.
 
 Record `planned`, `passed`, `failed`, `not_run`, or `unsuitable` per formal task, separately from the mathematical claim's status. A library gap is a formalization obstacle. If the user requires an end-to-end formal proof, ingredient checks and manual proof do not satisfy that requirement.

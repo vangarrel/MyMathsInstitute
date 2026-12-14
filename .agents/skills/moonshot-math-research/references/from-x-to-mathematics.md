@@ -22,14 +22,25 @@ Project Foghorn shows the value of specifying the question precisely. The team m
 
 The translation has a limit. A spending deadline can settle where to put the next month of work. Falsity requires a mathematical argument. Equally, a slow idea can earn time if it specifies a missing construction and explains what that construction would unlock. Thurston's account supplies a measure of the upside in terms of what mathematicians can now understand or communicate. Lakatos gives a way to use a counterexample by tracing it to the precise inference that failed. These are mathematical reasons for adopting the practices. X's accounts describe its experience. [Thurston, *On Proof and Progress in Mathematics*, §1](https://arxiv.org/abs/math/9404236) · [Lakatos, *Proofs and Refutations*, appendix 1](https://www.cambridge.org/core/books/abs/proofs-and-refutations/another-casestudy-in-the-method-of-proofs-and-refutations/AF9D68A35602B7F8F1409DF3E56C5D7B)
 
+## What two tests can miss
+
+Suppose two proposed equivariant classes agree after inverting $u$. Someone suggests that checking the fibre $u=0$ as well will recover the original equality. Make this precise as a claim about a $\mathbb Q[u]$-module $M$ and a difference $x\in M$. The rival explanation is that both tests can lose the same torsion.
+
+- **Neutral.** A free module gives no choice between the predictions. Localisation is injective there. Computing many more free examples will not decide the question.
+- **Failed.** Look for the shortest torsion chain with a nonzero multiple of $u$. In $M=\mathbb Q[u]/(u^2)$, the class $x=u$ is both divisible by $u$ and killed by $u$. This refutes the unrestricted deduction. It leaves the original geometric comparison open.
+- **Promising.** Replace the special fibre by reduction modulo $u^r$. For $T$ the $u$-power torsion, test the prediction that exactly $u^rT$ remains undetected. In the example $r=2$ detects $x$. To apply this test geometrically, determine the exponent in the relevant module and establish the stronger congruence.
+- **Fruitful result.** If $x=u^ry$ and $u^nx=0$, then $u^{n+r}y=0$. Conversely every element of $u^rT$ passes both vanishing tests. This proves the prediction for all modules and $r\geq1$. See [the original model calculation](../../labyrinth-exploration/examples/equivariant-pushforward/kernel.tex) and [the generalisation with Lean](../../formalize-lean-proof/references/section-zero.md#a-small-example).
+
+A related exercise for mirror symmetry starts with the [wall coefficients](wall-coefficients.md). Ask what would allow a finite list of contact orders to determine the constant term. A nonzero polynomial invisible to all the sampled orders is an informative failure. It tells us to look for a geometric bound or a recurrence. It supplies neither.
+
 ## How the existing Codex maths skills fit
 
-The new skill answers one upstream question. Which change of viewpoint has earned a sustained proof attempt, and what evidence justifies that choice? The following handoffs depend on the work the researcher has requested.
+After Labyrinth has mapped the missing implications, use this skill to ask which change of viewpoint has earned a sustained proof attempt. Try small versions of the alternatives and record the evidence before choosing. The following handoffs depend on the work the researcher has requested.
 
 | Mathematical situation | Skill and material to carry forward |
 | --- | --- |
 | An exact example exhibits a surprising cancellation | `discover-hidden-math-structure` takes the formula, conventions, competing explanations and the first test that separates them. It can also supply the initial example for a wider moonshot. |
-| A conjecture or a substantial proof gap already has a research programme | `discover-prove-math` owns the target and its proof. Use the moonshot skill at the point where a new route is needed. Return the best objection, exact surviving lemma and missing implication to the same record. |
+| A conjecture or a substantial proof gap already has a research programme | `discover-prove-math` owns the target and its proof. Use `labyrinth-exploration`, then `moonshot-math-research`, then `discover-hidden-math-structure` at the start of a new task. Revisit them when the evidence changes. Return the best objection, exact surviving lemma and missing implication to the same record. |
 | A decision needs a repeatable series of experiments | `loop-goal` can carry the domain, comparison, success criterion and stopping condition when an iterative experiment is in scope. A single decisive example can be recorded in a paragraph. |
 | There is a manuscript, a source-dependent inference or a formal theorem to check | `evidence-backed-paper-review` checks the written claim against the argument. Use `stacks-proof-audit` for an applicable Stacks dependency or `formalize-lean-proof` for the specified Lean statement. Supply the exact claim and hypotheses. |
 | A result or obstruction is ready to communicate | `write-rising-sea-mathematics` develops the mathematical exposition. `explain-mathematical-progress` identifies the gain over the previous understanding. `curate-math-research` preserves established results and retired routes when project curation is requested. |

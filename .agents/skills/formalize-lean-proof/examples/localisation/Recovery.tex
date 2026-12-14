@@ -1,0 +1,75 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=29mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{What localisation and divisibility detect}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-3em}
+\begin{abstract}
+A class can vanish after localisation and still be divisible by an
+element we have inverted. We determine exactly which classes escape
+both tests.
+\end{abstract}
+
+\section*{Introduction}
+Suppose two classes in a module \(M\) agree after inverting a
+multiplicative set \(S\), and their difference is a multiple of some
+\(s\in S\). When do the classes agree in \(M\)?
+
+The fraction relation identifies the kernel of localisation with
+the \(S\)-torsion \(T\) \cite[Tag 00CM, \S 10.9]{Stacks}.
+The two tests together leave precisely \(sT\).
+Indeed, if \(x=sy\) is torsion, an annihilator of \(x\) multiplied
+by \(s\) kills \(y\). Thus the relevant question in a geometric
+comparison is how much of the torsion survives multiplication by
+\(s\). For powers of a parameter \(u\), this asks how far one
+should go beyond reduction modulo \(u\).
+
+\setcounter{section}{-1}
+\section{Conventions and inputs}\label{sec:inputs}
+Let \(R\) be a commutative ring, \(M\) an \(R\)-module and
+\(S\subseteq R\) a multiplicative set containing \(1\).
+Write \(T=\{y\in M\mid ay=0\text{ for some }a\in S\}\).
+Taking both denominators equal to \(1\) in the relation preceding
+Definition 10.9.6 of \cite[Tag 00CM]{Stacks} gives
+\begin{equation}\label{eq:fractions}
+ x/1=0\ \text{in }S^{-1}M \quad\Longleftrightarrow\quad x\in T .
+\end{equation}
+There are no conjectural inputs.
+
+\section{The common kernel}
+\begin{theorem}\label{thm:kernel}
+For every \(s\in S\) and \(x\in M\),
+\[
+ x/1=0\ \text{in } S^{-1}M \quad\text{and}\quad x\in sM
+ \qquad\Longleftrightarrow\qquad x\in sT .
+\]
+\end{theorem}
+\begin{proof}
+Write \(x=sy\). If \(x/1=0\), choose \(a\in S\) with \(ax=0\)
+by \eqref{eq:fractions}. Then \((as)y=0\) and \(as\in S\), so
+\(y\in T\). Conversely, if \(y\in T\), choose \(a\in S\) with
+\(ay=0\). Then \(a(sy)=s(ay)=0\), so \(sy\) vanishes after
+localisation by \eqref{eq:fractions}.
+\end{proof}
+
+\begin{corollary}\label{cor:recover}
+Let \(s\in S\) satisfy \(sT=0\). If \(x/1=0\) and \(x\in sM\),
+then \(x=0\).
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:kernel} gives \(x\in sT=0\).
+\end{proof}
+
+\begin{thebibliography}{1}
+\bibitem{Stacks} The Stacks Project Authors,
+\emph{The Stacks Project}, Algebra, \S 10.9, Localization,
+\href{https://stacks.math.columbia.edu/tag/00CM}{Tag 00CM},
+accessed 12 December 2026.
+\end{thebibliography}
+\end{document}

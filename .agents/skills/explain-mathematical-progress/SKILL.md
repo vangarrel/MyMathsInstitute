@@ -9,6 +9,8 @@ Treat the product of mathematics as increased human clarity and understanding, n
 
 Read [references/thurston-lens.md](references/thurston-lens.md) when applying this skill for the first time in a conversation or when evaluating a substantial paper or research programme.
 
+When explaining a [research milestone](../discover-prove-math/references/steering.md#teams-and-milestones), start from the researcher's original question. Show what the new result lets us see or do, give the decisive example or implication and say what still resists explanation. For a team update, credit the contribution and name the next test. When explaining why one approach won out, draw on the [opening trials](../discover-prove-math/references/research-loop.md#before-a-sustained-proof). Identify a concrete failure or neutral test and the insight that justified the change. Separate a choice of research direction from a question the proof itself must answer.
+
 ## Establish the comparison
 
 Identify:
@@ -21,6 +23,10 @@ Identify:
 Use the strongest fair baseline, not a straw man. Separate “new to the author,” “new to this proof,” “new to the field,” and “newly made usable.” If priority or historical novelty matters and the sources do not establish it, verify it or state the uncertainty.
 
 Ground claims about the actual path of discovery in evidence such as the author's account, working notes, dated drafts, or recorded chronology. A polished proof can suggest a plausible route by which a reader might have arrived at the idea.
+
+Keep the [origin and version](../maths-paper-wiki/references/source-records.md) of each input and example. Cite the section and labelled result supporting the earlier baseline and the new argument at the comparison itself. Update these references and the relevant paper wiki when a source or interpretation changes. Draw lessons from the dated [history of attempts](../discover-prove-math/references/research-loop.md#record-of-approaches) only where it documents the actual discovery.
+
+For an introduction, turn the comparison into connected prose. State the main results and hypotheses, relate them to the closest work, explain the new idea through a proof sketch, show what can now be understood or done, and identify a precise next question. Use the [writing guide](../write-rising-sea-mathematics/SKILL.md) for a TeX article or research note.
 
 ## Reconstruct the before-and-after mental landscape
 

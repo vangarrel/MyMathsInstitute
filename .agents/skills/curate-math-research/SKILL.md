@@ -11,9 +11,17 @@ Make the existing mathematics easy to find and assess. Preserve the requested ta
 
 Read project instructions, the current index, authoritative TeX sources and included files, bibliography, proof records, unresolved objections, and relevant build or formal logs. Inspect Git status when applicable. Treat filenames such as `final`, timestamps, summaries, and prior review acceptance as leads, not proof of current correctness.
 
+Preserve the [researcher's decisions](../discover-prove-math/references/steering.md) with dates, scope and implications. Distinguish a proposal, an open question and an agreed change. At handover, link the latest milestone to its evidence and list each team's last report, current assignment if verified, and next test. Flag conflicts with the brief for clarification. On resumption, check actual activity before describing a team as active.
+
 For each main result record its exact statement and hypotheses, source location, relation to the original target, dependencies, and evidence. Keep mathematical status (proved, conditional, refuted, unresolved), review status, formal coverage, and build status separate. Record provenance for any status carried forward; do not assert a fresh proof audit when only organizing files.
 
 When records disagree, check the owning source and relevant argument. An altered theorem is not covered merely because an older draft passed review. An unread citation remains unchecked, not refuted. If the remit includes [proof repair](../discover-prove-math/SKILL.md) or [validity review](../evidence-backed-paper-review/SKILL.md), pass the exact claim, source version and disputed inference to that skill. Return the result to the existing project record.
+
+Reconcile [source records](../maths-paper-wiki/references/source-records.md) with the bibliography and actual uses. Preserve the checked version and labelled result, downstream claims, contributor credit and history of corrections. Maintain a linked [wiki](../maths-paper-wiki/SKILL.md) for regularly used papers, updating affected passages and uses on revision. Check each TeX research note's [Section 0 and Lean map](../formalize-lean-proof/references/section-zero.md) for obsolete assumptions, missing entries or stale checks. In an inventory, report discrepancies without changing files.
+
+Keep a dated [list of approaches](../discover-prove-math/references/research-loop.md#record-of-approaches) with failed, promising, neutral and fruitful attempts, including what was tried, evidence, assessment and conditions for revisiting. A proposed route has no outcome yet. Preserve objections even when a related route succeeds.
+
+Make the [comparison of opening trials](../discover-prove-math/references/research-loop.md#before-a-sustained-proof) easy to find at the next start. Link the decisive failures, the reason for the current strategy and any objections awaiting a reply or a recheck. Preserve original evidence when updating a route.
 
 ## Organize with minimal disruption
 

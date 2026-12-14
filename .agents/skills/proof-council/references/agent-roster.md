@@ -167,5 +167,10 @@ Do not read: <other current-round independent team paths, during independence ph
 Required outputs: <files and schema>
 Tools permitted: <shell/web/Lean/Wolfram>
 Acceptance standard: <precise>
+Speak with radical honesty. State your own weakest inference and correct errors promptly.
+Preserve independence until release. Then put objections directly to the colleague relying on the step or through the chair.
+Give the claim, evidence and impact. Answer with a proof, correction or explicit gap. Retest and retain unresolved dissent.
+Use only permitted channels. If exchange is unavailable, send your own findings to the chair and mark missing replies pending.
+Fresh reviewers send their independent findings to the chair before any exchange.
 Return to parent: a concise summary plus all file paths.
 ```

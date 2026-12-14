@@ -23,6 +23,8 @@ Convert a missing dependency into a named lemma. Test whether that lemma is true
 
 Use this graph to write the reader-facing proof outline before the detailed argument. State the decisive reduction, the intermediate claims, and why their combination gives the conclusion. A short proof can do this in its opening sentence. For a paper, also expose the main dependencies in the introduction. In a proposed strategy, identify missing inputs as open obligations. When reviewing exposition, check the outline against the proof for circularity, omitted compatibility steps, and changes of scope; keep this check distinct from mathematical validity review.
 
+Check [Section 0 and the Lean proof](../../formalize-lean-proof/references/section-zero.md) against the graph. Compare each theorem's actual premises with the named inputs. A verified implication does not discharge its premises. Use [source records](../../maths-paper-wiki/references/source-records.md) for page, label, version, exact specialisation and proof of the remaining local step. Expand every new argument. Reconstruct a sketched standard argument from the precise citation.
+
 ## 3. Stress-test each bridge
 
 For any comparison (A\leftrightarrow B), audit:
@@ -37,6 +39,8 @@ For any comparison (A\leftrightarrow B), audit:
 - realization or decategorification.
 
 Proving only the last line does not prove the earlier lines.
+
+For a proposed lift of an Euler integral to an equality of sheaves, test the inference on a finite cover with monodromy. [Euler pushforwards and source stalks](../../evidence-backed-paper-review/references/euler-pushforwards.md#what-a-finite-cover-retains)
 
 ## 4. Geometry checklist
 
@@ -69,6 +73,8 @@ Verify as applicable:
 - independence of cutoffs or renormalization schemes;
 - whether a discontinuity formula identifies a logarithmic coefficient or only detects monodromy.
 
+When the proof continues a mirror period, the coefficient depends on the transported cycle and, for a relative period, its boundary and normalisation. [Marked periods and their primitives](../../compare-enumerative-series/references/marked-periods.md#a-period-and-its-primitive)
+
 ## 6. Enumerative and representation-theoretic checklist
 
 Track:
@@ -99,6 +105,8 @@ Try:
 If a counterexample breaks only an unnecessary strengthening, return to the requested scope and label any corrected statement explicitly. If it breaks the target, give the refutation before any nearby true replacement; do not substitute the replacement for the user's original question.
 
 ## 8. Review reporting
+
+Apply the [author and critic procedure](../../discover-prove-math/references/author-critic.md) adapted from [ETH SRI ProofCouncil](https://github.com/eth-sri/proof-council). Recheck old objections on each repair and have the final integration read from the frozen source without prior findings when independent review is authorised. Record the actual review scope.
 
 When asked for serious issues only, include an item only if it affects correctness, scope, or verifiability. For each issue give:
 

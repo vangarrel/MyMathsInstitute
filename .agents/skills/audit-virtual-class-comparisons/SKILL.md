@@ -7,6 +7,12 @@ description: "Audit a proposed equality, pushforward or gluing formula for virtu
 
 Start at the disputed equality. Write both sides in the same Chow or homology group, with the coefficient ring, support and any localisation. If the assertion concerns a number, write the insertions and the map that takes its degree. For moduli of curves or maps, retain the genus, curve class, markings, contact orders and decorations that distinguish the two sides.
 
+If the intended comparison is ambiguous, [clarify the target](../discover-prove-math/references/steering.md#decisions-during-the-work) with the researcher or coordinator. Would equality of invariants suffice, or is equality of classes required before taking degrees? Report the strongest comparison obtained and any information lost. Seek direction before substituting a numerical result for the agreed target.
+
+For a new research question, start with [the three opening skills](../discover-prove-math/references/research-loop.md#before-a-sustained-proof) or use the comparison already made. Try different mechanisms, such as identifying obstruction theories directly and comparing their pushforwards. Record where each test loses information. Keep a requested audit within its scope.
+
+Keep a [source record](../maths-paper-wiki/references/source-records.md) for each square, obstruction theory and pushforward. At each equality cite the checked version, section and labelled clause. Match the hypotheses arrow by arrow. Mark which comparison is constructed here. Update the proof step and the relevant paper wiki if the diagram or source changes.
+
 ## Trace the class through the diagram
 
 Name the map on moduli and, where relevant, the map on their bases. For a formula of the form $p_*[M']^{\mathrm{vir}}=d[M]^{\mathrm{vir}}$, locate the theorem producing the factor $d$. Identify where its degree is measured, which map is proper on the cycle being pushed, and how the relative obstruction theory on each side enters. In a pullback argument check the comparison of obstruction theories over the indicated cotangent complexes. If an excess obstruction bundle occurs, identify its contribution. An equality of potentials on a chart identifies the functions there. For a contraction, examine the tangent and obstruction complexes over the exceptional locus as well.

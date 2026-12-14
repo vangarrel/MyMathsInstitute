@@ -203,6 +203,8 @@ The validator writes:
 
 ## Immutability and provenance
 
+Link each source to the precise claim and proof step it supports. Prefer the checked journal text and corrections. A versioned arXiv paper, textbook edition or Stacks Project tag with date also works. Cite the section, labelled result or equation, exact clause and any substitution or convention change. Check the hypotheses locally. Record unchecked sources as such. Retain the origins and revisions of data, scripts, examples and ideas too. Keep a linked wiki entry for each recurring paper. On a new use, correction or version change revisit the passage, preserve prior locators, update the wiki, and recheck dependent arguments.
+
 After a round is complete:
 
 - do not modify independent team files;

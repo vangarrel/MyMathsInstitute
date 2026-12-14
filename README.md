@@ -19,6 +19,14 @@ Using a chat with file uploads? Attach the [series skill](.agents/skills/compare
 
 Start with the [research walkthrough](docs/getting-started.md). It shows how to fill in the [full prompt](prompts/agentic-maths-research-template.md), choose the size of the first round, and resume a project. There is also a [short brief](prompts/research-brief.md) you can copy into your manuscript folder.
 
+For a new research task, the assistant first asks what would count as an answer. It then uses three skills in order.
+
+1. [Labyrinth](.agents/skills/labyrinth-exploration/SKILL.md) maps the argument, earlier failures and the first missing implication.
+2. [Moonshot](.agents/skills/moonshot-math-research/SKILL.md) tries different approaches on small cases where their predictions can disagree.
+3. [Discover hidden mathematical structure](.agents/skills/discover-hidden-math-structure/SKILL.md) looks for the reason behind a revealing example and tests that explanation on another case.
+
+Before committing to a long proof, the assistant reports what failed, what survived and which lemma is now worth proving. The [steering guide](.agents/skills/discover-prove-math/references/steering.md) shows how to follow teams and intervene when the direction changes. For a single calculation or a focused review, you can go straight to the relevant skill.
+
 To give a project its own GitHub repository, select **Use this template → Create a new repository** on the [My Maths Institute repository page](https://github.com/vangarrel/MyMathsInstitute). Choose **Private** if you want to work on an unpublished manuscript with invited collaborators.
 
 | If you are asking… | A place to begin |

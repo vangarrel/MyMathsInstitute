@@ -14,6 +14,8 @@
 
 ## 1. Round briefing
 
+Start from the [researcher's brief and decisions](council-questions.md). At each transition tell the coordinator which author or review teams have begun, what each is checking and what it has returned. Relay milestones and changes of direction to the researcher in the parent chat. Keep these progress messages outside the fresh critic's packet.
+
 Create `input/briefing.md` with:
 
 - exact problem statement;
@@ -26,6 +28,8 @@ Create `input/briefing.md` with:
 - tools available in the current environment.
 
 The briefing must separate facts supplied by the user, established results, working assumptions, and conjectural ideas.
+
+For a new investigation, use `labyrinth-exploration`, then `moonshot-math-research`, then `discover-hidden-math-structure`. If any skill is unavailable in an isolated installation, say so and follow the same method. Recover the dependencies and failed inferences. Try the riskiest step of different strategies on small examples. Explain one such example and test the explanation on another. Compare predictions with evidence, preserve failed and neutral trials and explain which new lemma deserves sustained work. If alternatives remain indistinguishable, improve the test. Reuse valid preparation from the parent task. Keep the coordinator's comparison outside blind author and fresh critic packets.
 
 ## 2. Author independence
 
@@ -99,6 +103,8 @@ Label every item as `speculative`, `testable`, `refuted`, or `verified-by-other-
 
 ## 3. Author cross-pollination
 
+Use radical honesty. After independent work, have each team name its own weakest step and ask a colleague about any disputed dependency. The person using it supplies a justification, correction or explicit gap. Recheck the reply and identify affected claims. The chair relays both sides if needed. Preserve an unanswered objection as pending.
+
 Each team ambassador produces a matrix:
 
 | External idea | Import? | Evidence | Required modification | Risk |
@@ -109,6 +115,8 @@ It must also identify incompatible assumptions. For example, one route may silen
 Cross-pollination ends with a proposed synthesis and a list of unresolved conflicts, not a rewritten final proof.
 
 ## 4. Author consensus
+
+For a research article or note, open with the main results, nearest literature, new ideas, proof sketch, gain in understanding and a concrete outlook. Collect conjectural inputs in Section 0. Give versioned citations with precise sections and labelled results where used. Explain each specialisation. Sketch well-documented standard proofs when the cited passage covers them. Give every new deduction in full and check [formal coverage](lean-protocol.md).
 
 The chair constructs a claim dependency graph. Process claims from foundational assumptions upward.
 
@@ -168,6 +176,8 @@ A critic should actively attempt to falsify the proof, not merely request more e
 
 ## 6. Critic cross-pollination
 
+Use the same exchange between critics. When author contact is allowed, send the precise objection to the author for a reply. Otherwise route it through the chair into the next repair. Record the result of retesting the reply. Withhold this exchange from a fresh reader until their independent findings are recorded.
+
 Cross-pollinators must:
 
 - deduplicate equivalent findings;
@@ -177,7 +187,7 @@ Cross-pollinators must:
 - upgrade severity when two local issues combine into a fatal circularity;
 - retain minority findings that have concrete evidence.
 
-A valid counterexample or failed Lean theorem overrides social consensus.
+A valid counterexample refutes its exact assertion. A failed Lean attempt leaves that check incomplete, even in a unanimous review. Only a separate mathematical argument, such as a checked proof of the negation, warrants refutation.
 
 ## 7. Critic consensus
 
@@ -235,6 +245,8 @@ The fresh critic receives no consensus rationale. Its report must answer:
 A fresh rejection becomes a first-class critic finding in the next round.
 
 ## 9. Next-round handoff
+
+In the working notes preserve a dated list of attempts. Record the source, prediction, method, actual test and domain, evidence, reason for assessing it as failed, promising, neutral or fruitful, and the condition for reopening. Distinguish proposals, timeouts and scheduling decisions from mathematical verdicts. Append changes and consult earlier attempts before repeating work.
 
 Write `next_round_briefing.md` containing only:
 

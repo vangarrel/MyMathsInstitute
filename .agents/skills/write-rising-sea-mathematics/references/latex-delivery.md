@@ -16,7 +16,7 @@ When creating a standalone article, use a conservative package set and a compili
 
 - Put display punctuation in the source.
 - Use `align` for genuinely aligned equations and `equation` for a single numbered display.
-- Label only equations and statements that are referenced.
+- Give stable labels to statements, input conjectures and displays used by the text, a proof record or a Lean declaration.
 - Use `\operatorname`, declared math operators, and semantic macros consistently.
 - Avoid manual spacing as a substitute for correct environments.
 - Keep line lengths readable when practical, without mechanically reflowing delicate mathematics.
@@ -24,18 +24,22 @@ When creating a standalone article, use a conservative package set and a compili
 
 ## Standalone article skeleton
 
-Include, when appropriate:
+For a TeX research article or note use a title and concise abstract, then an unnumbered introduction with the results, literature, ideas, proof sketch, advance and outlook. Follow it with [Section 0 and the Lean proof](../../formalize-lean-proof/references/section-zero.md). In a standard article class the opening can use
 
-1. title and concise abstract;
-2. introduction with main theorem and a substantive outline of the proof, including its obstacle, mechanism, and principal dependencies;
-3. setup and conventions;
-4. main structural sections;
-5. examples or checks;
-6. bibliography with verified entries.
+```tex
+\section*{Introduction}
+% State the question, results and proof sketch here.
+\setcounter{section}{-1}
+\section{Conventions and inputs}\label{sec:inputs}
+% State every input conjecture, or say none. Separate established inputs.
+\section{The main construction}
+```
+
+Use the section counter only once. Adapt to the class and existing labels, and verify the rendered heading is 0. A [complete small example](../../formalize-lean-proof/examples/localisation/Recovery.tex) has no conjectural inputs. Put the full proofs in the body, with examples where they illuminate a definition or hypothesis. Include a bibliography with the [actual editions and pinpoint citations](../../maths-paper-wiki/references/source-records.md). Check every key and locator against the source after the last revision. Keep the formal correspondence and logs alongside the paper, subject to the requested output format.
 
 Do not add an acknowledgments section, author affiliation, funding statement, or invented metadata unless supplied.
 
-Put the mathematical outlines in the delivered source itself: the introduction carries the global strategy, substantive sections explain their role, and proofs open with their mechanism before the details. If the user asks for only `.tex`, integrate these into the article prose without adding a separate planning report. Use descriptive headings and named proof steps when they aid navigation; keep short arguments in connected prose.
+Place the mathematical outline in the delivered source. Use section and proof openings to explain the next step of the argument. If the user asks for only `.tex`, integrate these into the article prose without adding a separate planning report. Use descriptive headings and named proof steps when they aid navigation; keep short arguments in connected prose.
 
 ## Verification
 

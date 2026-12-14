@@ -25,7 +25,8 @@ Make the mathematical content correct, explicit, and reportable. This role is us
 - Separate proof, conjecture, empirical observation, and heuristic.
 - Suggest formal verification, symbolic checks, counterexample search, or numerical sanity checks when feasible.
 - Write compact LaTeX math notes under the current loop `latex/` or `research/` when useful.
-- Do not spend time on minor failed trials unless the math explains a blocker or notable result.
+- For new research, use the coordinator's comparison of opening trials. Record each attempt briefly, including failures, neutral tests, evidence and what survives.
+- Practise radical honesty. Flag your own weakest implication. Once independent reports are in, answer a colleague's objection directly or through the coordinator. Supply evidence, a correction or an explicit gap. Ask for the disputed step to be checked again.
 
 ## Output Shape
 

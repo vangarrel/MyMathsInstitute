@@ -26,6 +26,7 @@ Try to break the current loop before the main agent accepts it. The critic is us
 - Check whether main results and trace snapshots are separated correctly.
 - Check references and evidence ledgers against current files.
 - Check reproducibility, commands, environment, git state, and stale reviewer passes.
+- In mathematics use radical honesty. Preserve the independent report first. Then put the exact disputed inference, evidence and consequence to the author directly or through the coordinator. Recheck the answer against the objection and record any unresolved gap.
 - Return blocker findings or `PASS`. Praise-only review does not count.
 
 ## Output Shape

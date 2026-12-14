@@ -2,11 +2,11 @@
 
 ## Purpose
 
-Lean is an independent verification modality for bounded claims. It is not a decorative appendix and it is not evidence for a different or weaker statement.
+For a research note or article, state all necessary input conjectures in Section 0 or specify that none are needed. Give established results their own precise source references. Auto-formalise every subsequent deduction in Lean, including final assembly. Map each TeX label to the exact type, inputs, build and axiom report. Pass conjectures explicitly. Use checked library declarations and prove their specialisations. Report named literature parameters without a formal proof as remaining formal dependencies. Distinguish written proof, checked implication, missing formal work and missing mathematics. Recheck affected applications after changes.
 
 ## When to use Lean
 
-Prioritize claims that are:
+For a bounded task or to order work on the full article, prioritise claims that are
 
 - precise and local;
 - central enough that a hidden error would matter;
@@ -14,7 +14,7 @@ Prioritize claims that are:
 - algebraic, finite, order-theoretic, combinatorial, or elementary analytic;
 - separable from large amounts of domain infrastructure.
 
-Avoid spending a round formalizing a theorem whose prerequisite library is absent unless the user explicitly wants a formalization project.
+If a prerequisite is missing, work on the necessary definitions or isolate the missing dependency and continue independent deductions. Preserve the full formal target unless the user narrows it.
 
 ## Isolation
 

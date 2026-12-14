@@ -2,6 +2,8 @@
 
 ## Purpose
 
+For the upstream division of work see [ETH SRI, ProofCouncil, author–critic workflow, lines 55–175](https://github.com/eth-sri/proof-council/blob/1fcd5e51df23a3e458048da8c3b51da3a739ca50/configs/workflows/author_critic.yaml#L55-L175) and the [local reading procedure](round-protocol.md). This document describes the local adaptation. Its roles, file contracts and acceptance requirements are local choices.
+
 ProofCouncil preserves the original Author–Critic–Council–Compute architecture while replacing provider API calls with Codex-native subagents. The parent Codex thread is the workflow engine; the filesystem is the durable state; deterministic scripts are the gatekeeper.
 
 ## Mapping from the original design

@@ -2,7 +2,9 @@
 
 ## Purpose
 
-Formal and computational work tests bounded claims, finds examples, checks identities, and supplies exact certificates. It complements, but does not replace, a theorem-level proof for unbounded or geometric claims.
+For a TeX research note or article plan formal tasks for the whole argument after Section 0, including the final assembly. Bounded checks can establish individual ingredients. Report exactly which mathematical and formal dependencies remain, including any geometric identification.
+
+State all input conjectures in Section 0 or state that none are used. Keep verified imports separate, with edition, section, precise result and hypothesis checks. Generate and build Lean declarations for each subsequent argument in dependency order. Use explicit hypotheses for conjectures, checked declarations for literature and a proof of each application. Track any literature parameter missing a Lean proof as a relative check. Map TeX labels to full types and transitive axioms. Rerun affected proofs on changes. Keep open mathematical gaps and unformalised deductions visible. The `formalize-lean-proof` skill has a worked example when installed.
 
 ## Task contract
 

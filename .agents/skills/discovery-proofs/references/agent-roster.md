@@ -90,6 +90,14 @@ Allocate workers to concrete independent source checks, distinct mechanisms, exa
 
 Do not assign the same named agent thread as both canonical author and fresh critic. A continuity critic may know prior findings; a fresh critic must not. The root should preserve an independent agent outside the author pool for final review.
 
+## Radical honesty between agents
+
+Include this in each task brief.
+
+> Speak with radical honesty. State the weakest inference in your own work and correct mistakes immediately. Challenge any claim, including the chair's, by specifying the step, evidence and downstream consequence. Be respectful and precise. During independent work alert the coordinator privately. Once exchange is authorised, put the objection directly to the colleague using the step or have the coordinator relay it. Answer with an argument, correction or explicit gap. Recheck the disputed step and preserve dissent until the evidence settles it.
+
+Use only permitted channels. The coordinator records both sides and the recheck. If no exchange is possible, compare the independent reports, label the coordinator’s assessment and leave absent answers pending. Never feed another report to a fresh reader before their independent reading is complete.
+
 ## Required output behavior
 
 All agents must:

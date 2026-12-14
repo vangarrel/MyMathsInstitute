@@ -16,6 +16,8 @@ The loop does not accept smoke results as final evidence unless the goal contrac
 
 Begin with intake: extract the goal contract from the request and existing context, state useful defaults, and proceed with work already authorized. Ask concise questions only when missing information materially affects success criteria, assumptions, resources, or the deliverable. Do not require a separate approval turn when the user has already supplied enough information to act.
 
+For sustained mathematical work, use the [research interview and updates](../../discover-prove-math/references/steering.md) during intake and at decisions. Begin new research with `labyrinth-exploration`, then `moonshot-math-research`, then `discover-hidden-math-structure`. Recover earlier failures, try different mechanisms and test an explanation on another example before scaling up. Put the agreed outcome and any pending choice in the existing contract or checkpoint. Return each team's progress and the mathematical significance of milestones in the main chat. An index update alone cannot convey a decision to the researcher.
+
 The intake must resolve or propose defaults for:
 
 - Research or engineering question.

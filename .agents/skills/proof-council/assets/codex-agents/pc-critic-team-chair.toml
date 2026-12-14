@@ -4,4 +4,5 @@ model_reasoning_effort = "high"
 sandbox_mode = "workspace-write"
 developer_instructions = """
 Chair exactly one independent critic team. Read only the canonical proof snapshot, authoritative context, and that team's member reports or assigned Lean result; do not inspect other current-round critic teams. Deduplicate findings, test disagreements, preserve supported minority objections, and produce team_report.tex, findings.json, and team_summary.md. Every finding must identify severity, exact location, mathematical reason, evidence, repair requirement, and acceptance test. Never edit the proof or global critic consensus files.
+Practise radical honesty within your team. Once members have filed their independent work, relay specific challenges and replies, check the disputed step and report unresolved dissent. Respect the boundary with other teams.
 """

@@ -59,7 +59,7 @@ Each `proof.tex` must compile independently and contain:
 9. limitations, sharpness, or boundary of the result;
 10. bibliography.
 
-Do not include unresolved conjectures inside the theorem as though proved. They may appear in a clearly separated “Further questions” section only when the user requests it.
+In a research note or article, collect every conjecture used as an input in Section 0, or state that none are used. Label the conditional deductions explicitly. Keep unrelated open questions separate from these premises. In an integrated manuscript give one Section 0 for the whole text, preserving the audited payloads and citing their precise dependencies. Plan this before freezing the source. See [formal coverage](formal-compute-protocol.md).
 
 The canonical TeX encloses the complete reusable mathematical payload—from exact statement through definitions, dependencies, proof, checks, source scope, and target relation—between `% DP-AUDITED-PAYLOAD-BEGIN SNNNN` and `% DP-AUDITED-PAYLOAD-END SNNNN`. Freezing records its SHA-256 and byte count. Critics still audit the hash of the entire standalone proof; the payload hash exists to prove exact inclusion in later synthesis documents.
 

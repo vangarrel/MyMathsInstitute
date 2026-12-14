@@ -33,16 +33,30 @@ Open the [research template](../prompts/agentic-maths-research-template.md). Cop
 | --- | --- | --- |
 | Deliverable | One proof or obstruction in chat | Ask for a TeX article and compiled PDF when you want a manuscript. |
 | Agents and resources | Solo, one fifteen-minute round, hand calculations | For independent approaches, choose a team limit and a round cap. A fresh review needs an agent or human reader who has yet to see the discussion. |
-| Lean and computation | Omit Lean and heavy jobs | For a formal milestone, name the declaration and provide the project's pinned toolchain. For a heavy computation, identify your scheduler or resource wrapper and its limits in the brief. |
+| Section 0 and Lean | Omit Lean and heavy jobs for this chat calculation | For a TeX research note or article, the template asks for all conjectural inputs in Section 0 and a Lean proof of the remaining deductions. Supply the pinned environment and record any gaps in coverage. |
 | Git and sharing | Local edits in the named project | Specify the destination and branch when you want to share or push work. |
 
 The template gives `prove/scripts/slot.py` as an example of a machine-specific resource wrapper. Supply the actual command used on your machine if you have one. With the first-session settings above, every step can be done by hand.
+
+## The first investigation
+
+Start with a short interview. If the statement is already clear, the assistant can state its understanding and take the first agreed step. For a new research question, use the following sequence even if you have a favourite strategy.
+
+1. **[Labyrinth](../.agents/skills/labyrinth-exploration/SKILL.md)** identifies what the proof needs. For the plane map above, distinguish the image on the open torus from the image of points on the coordinate lines.
+2. **[Moonshot](../.agents/skills/moonshot-math-research/SKILL.md)** tries different approaches. Can one construct a preimage by applying the displayed formula again? Can the pattern of zero coordinates exclude some target points? Try both tests before generalising.
+3. **[Discover hidden mathematical structure](../.agents/skills/discover-hidden-math-structure/SKILL.md)** asks what explains the calculation. On the torus the map takes coordinatewise reciprocals, up to projective scale. Predict what applying it twice does and check this directly. Now try a point with exactly one zero coordinate. Which step fails?
+
+Ask for the evidence behind each proposed route. The [record of attempts](../.agents/skills/discover-prove-math/references/research-loop.md#record-of-approaches) distinguishes failed, promising, neutral and fruitful tests. A proposed test stays untried until someone carries it out.
+
+If you use teams, the [coordinator](../.agents/skills/discover-prove-math/references/steering.md) tells you who has started, what each team is testing and what changed at a milestone. Ask for the alternatives before committing to a major change. Preserve independent first readings. During shared work, [radical honesty](../.agents/skills/discover-prove-math/references/research-loop.md#radical-honesty-between-agents) means naming the exact inference in doubt, obtaining the author's response and checking it. A missing reply remains pending.
 
 ## Keep a record you can return to
 
 The project chat, called the **Elephant** in the template, keeps track of hypotheses and decisions. A **Goldfish** is a fresh reader given the precise question, definitions and a frozen proof or brief. Ask that reader to identify the first implication they cannot justify. If your assistant has no independent readers, you can give the same packet to a colleague. Record who read which version and what they actually checked.
 
 Put a short statement and its current status in your project record. For example, “The constant-term formula holds for all degrees by the exponent count. The comparison with the quantum period uses the cited toric formula.” When a proof breaks, save the line where it breaks and what would repair it. For a longer project the template supplies claim and approach ledgers.
+
+At each use of an imported result, [record the source](../.agents/skills/maths-paper-wiki/references/source-records.md), the edition checked, the section and result label, and why its hypotheses hold. Update the wiki of a paper you use regularly. For a manuscript, the [writing guide](../.agents/skills/write-rising-sea-mathematics/references/article-voice.md), [author and critic procedure](../.agents/skills/discover-prove-math/references/author-critic.md) and [two worked TeX and Lean examples](../.agents/skills/formalize-lean-proof/references/section-zero.md) show how to present the argument and distinguish the proved deductions from their inputs.
 
 To resume, open a chat in the same research folder and send
 

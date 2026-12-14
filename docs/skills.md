@@ -1,6 +1,6 @@
 # Which skill fits my question?
 
-Each link opens the actual instructions. Start with the task that is blocking the mathematics. The full research prompt pairs Labyrinth and Moonshot at the beginning of a programme. A single calculation or manuscript question can use one skill on its own.
+Each link opens the actual instructions. Start with the task that is blocking the mathematics. For a new research task, use the first three skills below in order after the opening interview. Take the map from Labyrinth into Moonshot, then use Discover hidden mathematical structure to explain and test what you found. A single calculation or manuscript question can use one skill on its own.
 
 ## Find a mechanism or construct a proof
 
@@ -8,7 +8,7 @@ Each link opens the actual instructions. Start with the task that is blocking th
 | --- | --- | --- |
 | [Labyrinth exploration](../.agents/skills/labyrinth-exploration/SKILL.md) | The target and the arguments tried so far | A map of which implications remain open and which routes share an obstruction. |
 | [Moonshot maths research](../.agents/skills/moonshot-math-research/SKILL.md) | Competing explanations for a phenomenon | A small case where the explanations predict different outcomes. |
-| [Discover hidden mathematical structure](../.agents/skills/discover-hidden-math-structure/SKILL.md) | An unexpected example or a table you can reproduce | A candidate mechanism and a further prediction. |
+| [Discover hidden mathematical structure](../.agents/skills/discover-hidden-math-structure/SKILL.md) | An unexpected example or a table you can reproduce | An explanation, a test on a different case and the precise gap that remains. |
 | [Discover and prove mathematics](../.agents/skills/discover-prove-math/SKILL.md) | A precise lemma, the permitted inputs and the failed arguments | A proof, counterexample, conditional statement or identified gap. The template leaves a dedicated campaign for the researcher to start or delegate. |
 | [Loop goal](../.agents/skills/loop-goal/SKILL.md) | A repeatable test with an explicit stopping condition | A record of the trials and the evidence for each outcome. |
 
@@ -28,7 +28,7 @@ Each link opens the actual instructions. Start with the task that is blocking th
 | --- | --- |
 | [Maths paper wiki](../.agents/skills/maths-paper-wiki/SKILL.md) | A reading companion that ties definitions and citations to the proof steps using them. |
 | [Evidence-backed paper review](../.agents/skills/evidence-backed-paper-review/SKILL.md) | A claim-by-claim reading of the supplied manuscript and the evidence behind it. |
-| [Write rising-sea mathematics](../.agents/skills/write-rising-sea-mathematics/SKILL.md) | A proof or exposition organised around the definition that makes the argument work. |
+| [Write rising-sea mathematics](../.agents/skills/write-rising-sea-mathematics/SKILL.md) | A readable proof with precise references, complete new arguments and a [Section 0 and Lean companion](../.agents/skills/formalize-lean-proof/references/section-zero.md) for research articles. |
 | [Explain mathematical progress](../.agents/skills/explain-mathematical-progress/SKILL.md) | An account of the prior obstacle, the decisive idea and what becomes possible. |
 | [Curate maths research](../.agents/skills/curate-math-research/SKILL.md) | An index that points to the current proof, its status and earlier attempts. |
 | [Serre-style blackboard notes](../.agents/skills/serre-blackboard-notes/SKILL.md) | A timed outline and board-ready TeX for a research seminar or graduate lecture. |

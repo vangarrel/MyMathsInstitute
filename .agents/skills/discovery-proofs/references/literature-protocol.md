@@ -10,14 +10,7 @@ Literature is used for definitions, known examples, exact theorems, proof method
 
 ## Search order
 
-Prefer:
-
-1. primary research articles and monographs;
-2. author-posted or institutional versions;
-3. arXiv source and PDF;
-4. official journal versions;
-5. reliable surveys for orientation only;
-6. secondary summaries only as leads to primary sources.
+Prefer the corrected journal version when accessible and appropriate to the claim. A checked versioned arXiv paper, textbook edition, monograph or precise Stacks tag is also suitable. Respect a designated version. Record author-posted texts by their actual date or revision. Use summaries to locate primary passages. Compare labels, assumptions and conclusions before transferring references. Keep source records and recurring paper wikis current, including the exact sections and labelled clauses cited in the proof.
 
 For current or niche claims, search rather than relying on memory. Record the search date and queries.
 
@@ -36,7 +29,7 @@ For current or niche claims, search rather than relying on memory. Record the se
 
 ## arXiv source requirement
 
-For every load-bearing arXiv paper, run:
+For a load-bearing arXiv version used in this native programme, preserve its source archive when available and permitted. Use the checked versioned ID below. For a journal, textbook or Stacks input, record its own edition, location and passage in the source map. No arXiv counterpart is required for these inputs.
 
 ```bash
 python <skill-dir>/scripts/fetch_arxiv_source.py \
@@ -58,7 +51,7 @@ Do not delete the zip after extraction. The zip is the preserved source snapshot
 
 ## arXiv ID handling
 
-Accept modern IDs such as `2401.01234`, versioned IDs such as `2401.01234v2`, and legacy IDs such as `math/0301234`. Record the exact version used whenever the proof depends on version-specific wording.
+Accept modern IDs such as `2401.01234`, versioned IDs such as `2401.01234v2`, and legacy IDs such as `math/0301234`. Record the exact version inspected for every use.
 
 ## Source availability failures
 
@@ -72,7 +65,7 @@ When source retrieval fails:
 
 ## Theorem source map
 
-`literature/theorem_source_map.json` has entries such as:
+Use `literature/theorem_source_map.json` for each application. This fictional schema example illustrates an arXiv entry. Supply the real bibliographic key and locator, and use the actual edition or tag for other sources.
 
 ```json
 {
@@ -101,6 +94,8 @@ When source retrieval fails:
 - Verify that theorem direction is correct; a necessary condition cannot be used as sufficient.
 - Check numbering against the downloaded version.
 - Keep bibliography keys stable across proof capsules.
+
+Maintain a linked entry for each regularly used paper. Keep its checked edition, definitions, assumptions, results, relevant proof steps, open questions and applications current. On a new use or changed edition, revisit the passage and update affected claims, wiki links and formal obligations. Preserve old versions and stable IDs. An explicitly read-only review returns proposed changes.
 
 ## Literature agents
 

@@ -22,6 +22,8 @@ Examples of superficial diversity include:
 
 ## Registry schema
 
+Keep a dated assessment with the existing route report, linked to its registry ID. Record origin, hypothesis, prediction, what was actually tried, exact inputs and range, observed outcome, evidence, reason for the assessment, what survives and the test that would reopen or advance the route. Distinguish failed, promising, neutral and fruitful attempts from untried ideas. Preserve earlier assessments when revising a decision. A time limit gives no verdict on the theorem. Keep these assessments separate from the native status fields below.
+
 Each family entry should contain:
 
 ```json

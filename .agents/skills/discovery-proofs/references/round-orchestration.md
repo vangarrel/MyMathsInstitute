@@ -14,6 +14,14 @@ The root owns:
 
 Every round has one dedicated named specialist orchestrator. A round orchestrator may spawn bounded phase teams, serialize its canonical writes, and decide its internal phase transitions. It coordinates frequently with the root but may not silently change the global goal, promote its own work, or close the programme.
 
+## Research conversation
+
+The root speaks with the researcher. At the opening interview, restate what they want to understand and what would settle it. Use a distinguishing example if two interpretations fit. Clarify any important uncertainty before committing to a route. Use a complete brief immediately and invite corrections. On resume, recover the latest decision and verify which assignments are still live.
+
+- [Use the three opening skills](round-selection-protocol.md#before-choosing-a-route) to compare different mechanisms before a sustained proof. Share the strongest objection and what each test changed. Follow the [agent communication instructions](agent-roster.md#radical-honesty-between-agents). Once a team actually starts or changes, name its lead, mathematical question, current test, promised evidence and next report in the parent chat. Explain closures and reassignments.
+- Each orchestrator sends the root a short account of each team's work, evidence, obstacle and next test at agreed intervals and round end. Relay this to the user. Say when a report is pending. Announce a milestone or setback immediately with a witness, its exact scope and its effect on the original problem.
+- Ask for feedback before an undecided change of target, assumptions, main route or substantial allocation. Give options, tradeoffs and a recommendation. Ask a direct question and continue only work independent of the answer. Silence leaves the choice open. Record the reply, notify affected teams and check late reports against the current goal. Use the [goal update protocol](goal-update-protocol.md) for changes to the mathematical goal.
+
 ## Goal refinement protocol
 
 The goal is always the solution of a mathematical problem, not a project-management activity. It may begin functionally, for example “classify the objects exhibiting property P,” but should become progressively more concise and exact as the ambient category, definitions, quantifiers, and plausible theorem boundary stabilize.

@@ -35,6 +35,8 @@ Compilation failures, absent libraries, and timeouts are formal-task failures, n
 
 ## Source and evidence mapping
 
+Use the [source record and examples](../../maths-paper-wiki/references/source-records.md). Link each use to a TeX label and statement revision. Keep the exact journal, arXiv version, textbook edition or Stacks tag and clause in the record. Check recurring papers against their wikis and update affected uses.
+
 For each dependency record its statement, hypotheses, direction, category/field, conclusion used, proof or primary source location, and who checked the specialization. Preserve bibliographic versions and hash local source bytes. A cited theorem with unchecked hypotheses remains provisional.
 
 For computations record exact input, parameter domain, arithmetic/error model, command/environment, output, independent replay method, and the claim it can logically certify. Exhaustive finite enumeration requires a proof that the enumerated domain is complete. Numerical agreement and independently repeated samples do not establish an unbounded assertion.
@@ -47,11 +49,15 @@ Retain review versions. A proof or input change invalidates acceptance of the ol
 
 ## Critic record
 
+Use the [ProofCouncil adaptation](author-critic.md) for drafting, continuity, fresh reading and the disposition of objections. Distinguish self-review from independent review.
+
 Each serious finding contains: claim and location; exact inference being challenged; severity; mathematical evidence or failed hypothesis; effect on downstream claims; proposed repair; acceptance test; disposition (`open`, `fixed`, `superseded`, or `not_sustained`) with evidence.
 
 Critics check the target independently before reading repair suggestions. Fresh final critics do not receive prior votes, consensus summaries, or favorable rankings. One valid fatal finding prevents acceptance until resolved; counts of accepting reviewers never override a mathematical objection.
 
 ## Delivery audit
+
+For a research article or note check [Section 0 and the formal dependencies](../../formalize-lean-proof/references/section-zero.md). Trace the complete argument from each main result back to its hypotheses, inputs and sources. A standard proof may be sketched with a checked precise citation. Supply every new argument and application in full.
 
 An accepted TeX synthesis contains full theorem statements and actual proofs. Audit its logical integration separately from individual lemma acceptance. Freeze the final source bundle, rebuild the PDF from those bytes, inspect references/citations and requested layout, then record source/PDF provenance. If the artifact cannot build, report that limitation without changing mathematical truth status; keep formal publication/promotion status pending if compilation is required.
 

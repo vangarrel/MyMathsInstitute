@@ -9,6 +9,8 @@ Check the mathematical argument the user actually supplied. Use the Stacks Proje
 
 Use this as the specialist source-and-application audit within an existing research, manuscript-review, or wiki task. Keep its claim IDs and controller. Use `formalize-lean-proof` for constructing or repairing the Lean wrapper, sharing the same target and evidence rather than starting a second audit. Read [integration.md](references/integration.md) when handing evidence between these workflows.
 
+Keep the [source record](../maths-paper-wiki/references/source-records.md) current for each use, including the Stacks tag, clause, date or revision, any outside theorem's edition, section and label, and the declaration actually checked. Link corrections to the relevant proof and recurring paper wiki. Compare a research article's assumptions with [Section 0 and its Lean map](../formalize-lean-proof/references/section-zero.md). Report omissions in a review-only task. For a contested proof use the [continuing and fresh readings](../discover-prove-math/references/author-critic.md) adapted from [ETH SRI ProofCouncil](https://github.com/eth-sri/proof-council) within the authorised review.
+
 ## Resources
 
 - Read [source-access.md](references/source-access.md) for primary sources, tag lookup, review tiers, version pinning, and observed website data access.
@@ -20,7 +22,7 @@ Use this as the specialist source-and-application audit within an existing resea
 ## 1. Establish the target and capabilities
 
 1. Read the complete theorem, proof, relevant definitions, and standing hypotheses. Preserve manuscript locations and the input version or hash. Prefer supplied LaTeX to reconstructed PDF mathematics.
-2. State which theorem and proof segment are being audited. Continue with reasonable scope assumptions; ask only when different mathematical interpretations block progress.
+2. State which theorem and proof segment are being audited. Use the existing brief. [Clarify](../discover-prove-math/references/steering.md#decisions-during-the-work) conflicting interpretations with the researcher or coordinator. Report a missing indispensable hypothesis promptly with the tag and exact consequence. Ask before adopting a strengthened hypothesis as a change of target.
 3. Extract global hypotheses and material intermediate assertions. Assign stable identifiers such as C01 and C02; record hypotheses available at each location.
 4. Identify actual capabilities: source browsing, local Stacks/Mathlib checkout, Lean/Lake, and any connected Lean executor. Do not invent an Axiom endpoint for submitting arbitrary proofs.
 5. Default to a mathematical audit plus focused formal checks when supported. If Lean or a dependency is unavailable, complete the source audit and record the blocked execution. Never equate unavailable infrastructure or failed proof search with falsity.
@@ -32,7 +34,7 @@ For each material inference, record the manuscript sentence, context, desired co
 
 Keep dependencies acyclic unless a justified induction or other mathematical construction explains the cycle. Check that every hypothesis is stated or follows from earlier valid steps. A formal theorem assuming the disputed assertion is only a conditional check.
 
-For substantial arguments, use an independent reviewer when available and authorized to inspect the extracted statement and hypothesis instantiations. Give source artifacts and the target, not an instruction to confirm the first reviewer's conclusion. If working alone, complete the audit and describe its actual review provenance. Agreement between agents supports review; it is not kernel evidence.
+For substantial arguments, use an independent reviewer when available and authorized to inspect the extracted statement and hypothesis instantiations. Give source artifacts and the target, not an instruction to confirm the first reviewer's conclusion. After independent reports, have the auditor and author [address disagreements directly](../discover-prove-math/references/research-loop.md#radical-honesty-between-agents) with the exact clause, reply and recheck. If working alone, complete the audit and describe its actual review provenance. Agreement between agents supports review; it is not kernel evidence.
 
 ## 3. Retrieve exact results
 

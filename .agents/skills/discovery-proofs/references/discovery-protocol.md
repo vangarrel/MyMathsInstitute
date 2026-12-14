@@ -27,6 +27,8 @@ Convert the mechanism into exact statements, disproof tests, dependencies, and t
 
 ## Object-based cross-pollination
 
+Use [radical honesty](agent-roster.md#radical-honesty-between-agents) once independent reports are recorded. Ask the receiving agent to challenge the weakest assumption of a proposed transfer. The sender replies with evidence or a correction. Retest it and link both messages and any unresolved objection to the packet.
+
 Cross-pollination transfers mathematical objects rather than route rankings or social confidence. Valid packet types include lemmas, definitions, examples, counterexamples, computations, obstructions, proof ideas, source theorems, and normal forms.
 
 Create and evaluate a packet with:

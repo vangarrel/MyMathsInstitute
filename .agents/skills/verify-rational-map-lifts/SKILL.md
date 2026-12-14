@@ -7,6 +7,12 @@ description: "Determine fibres and images of projective-plane rational maps, inc
 
 Fix a nonzero triple of homogeneous forms of the same degree over a field $k$. Identify the source open, target and field in each assertion. A question about a displayed linear system, the rational map on its maximal domain, or a resolved morphism can give different answers.
 
+When the intended domain or field remains ambiguous, [ask for clarification](../discover-prove-math/references/steering.md#decisions-during-the-work) using a point where the interpretations differ if possible. Report an exceptional fibre or failed lift at its exact scope. Ask before replacing the original question by one on a resolution or over another field.
+
+For a new investigation begin with [the three opening skills](../discover-prove-math/references/research-loop.md#before-a-sustained-proof). Reuse earlier trials and compare distinct approaches, such as constructing a preimage and seeking an obstruction on an exceptional stratum. Keep the witnesses to failed attempts. A single prescribed computation keeps its own scope.
+
+Keep the [origins of the inputs](../maths-paper-wiki/references/source-records.md) with the witness. Record the exact source version and labelled formula for the forms, field, open subset, lifting choices, script revision and seed or enumeration range. Update that record on a new lift and cite any imported result by section and clause. In a search, retain the [attempted pencils and their assessments](../discover-prove-math/references/research-loop.md#record-of-approaches), including inconclusive tests.
+
 ## Choose the domain
 
 For the displayed triple $F$, work on $U_F=\mathbb P^2\setminus V(F_0,F_1,F_2)$. For the maximal domain of the rational map on the plane, first divide out the homogeneous gcd, then remove the common zeros of the resulting forms. For an explicitly prescribed open, keep that open in the calculation. For instance $[X^2:XY:XZ]$ is the identity on $X\ne0$ and extends to the identity on all of $\mathbb P^2$. [Domains of rational maps, Stacks Project §29.50](https://stacks.math.columbia.edu/tag/01RR)
