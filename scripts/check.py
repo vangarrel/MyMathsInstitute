@@ -14,6 +14,7 @@ OPTIONAL_SKILLS = ROOT / "optional-skills"
 EGM = ROOT / "third_party" / "egm"
 TEMPLATE = ROOT / "prompts" / "agentic-maths-research-template.md"
 BRIEF = ROOT / "prompts" / "research-brief.md"
+STEERING = ROOT / "prompts" / "steering.md"
 OPENING = ["labyrinth-exploration", "moonshot-math-research", "discover-hidden-math-structure"]
 
 
@@ -57,7 +58,8 @@ def main():
     template = TEMPLATE.read_text(encoding="utf-8")
     check_opening(TEMPLATE, template)
     check_opening(BRIEF, BRIEF.read_text(encoding="utf-8"))
-    print("Checked the three opening skills in both research prompts.", flush=True)
+    check_opening(STEERING, STEERING.read_text(encoding="utf-8"))
+    print("Checked the opening skills in the template, brief and steering guide.", flush=True)
     names = sorted(set(re.findall(r"`((?:egm:)?[a-z]+(?:-[a-z]+)+)`", template)))
     if not names:
         raise ValueError("No skill references found in the research prompt")

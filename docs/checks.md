@@ -8,7 +8,7 @@ python3 scripts/check.py
 
 On Windows, `py -3 -X utf8 scripts/check.py` uses the Python launcher. Python 3.11 or later suffices for this check. It uses the standard library and runs offline.
 
-The check verifies that the full prompt and short brief open new research with Labyrinth, Moonshot and Discover hidden mathematical structure in that order. It resolves skill names in the template, checks the maths skill entries and local links, runs the [period calculation](../examples/plane-period/README.md) and validates two research maps. The second map deliberately has an open geometric comparison. A map can be internally consistent while a claim in it remains unresolved. [Open comparison](../.agents/skills/labyrinth-exploration/examples/equivariant-pushforward/map.json)
+The check verifies that the full prompt, short brief and steering guide open new research with Labyrinth, Moonshot and Discover hidden mathematical structure in that order. It resolves skill names in the template, checks the maths skill entries and local links, runs the [period calculation](../examples/plane-period/README.md) and validates two research maps. The second map deliberately has an open geometric comparison. A map can be internally consistent while a claim in it remains unresolved. [Open comparison](../.agents/skills/labyrinth-exploration/examples/equivariant-pushforward/map.json)
 
 GitHub also runs the bundled checks for paper-wiki structure, Stacks source lookup fixtures and experiment records on Linux and Windows. You can inspect the commands and the results for a particular revision. [Workflow definition](../.github/workflows/checks.yml) · [GitHub Actions runs](https://github.com/vangarrel/MyMathsInstitute/actions/workflows/checks.yml)
 

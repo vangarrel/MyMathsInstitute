@@ -2,7 +2,9 @@
 
 ## Open the files
 
-Download and extract the [ZIP](https://github.com/vangarrel/MyMathsInstitute/archive/refs/heads/main.zip). Open the folder containing `README.md`, `prompts` and `examples` as a local project in your assistant. For a Git checkout the equivalent commands are
+For guided installation, [give your assistant the setup request](../README.md#install-the-skills). For each research project, copy the [research template](../prompts/agentic-maths-research-template.md), [brief](../prompts/research-brief.md) and [steering guide](../prompts/steering.md) into its `prompts/` folder. Preserve any changes you have already made.
+
+For manual setup, download and extract the [ZIP](https://github.com/vangarrel/MyMathsInstitute/archive/refs/heads/main.zip). Open the folder containing `README.md`, `prompts` and `examples` as a local project in your assistant. For a Git checkout the equivalent commands are
 
 ```sh
 git clone https://github.com/vangarrel/MyMathsInstitute.git
@@ -48,7 +50,7 @@ Start with a short interview. If the statement is already clear, the assistant c
 
 Ask for the evidence behind each proposed route. The [record of attempts](../.agents/skills/discover-prove-math/references/research-loop.md#record-of-approaches) distinguishes failed, promising, neutral and fruitful tests. A proposed test stays untried until someone carries it out.
 
-If you use teams, the [coordinator](../.agents/skills/discover-prove-math/references/steering.md) tells you who has started, what each team is testing and what changed at a milestone. Ask for the alternatives before committing to a major change. Preserve independent first readings. During shared work, [radical honesty](../.agents/skills/discover-prove-math/references/research-loop.md#radical-honesty-between-agents) means naming the exact inference in doubt, obtaining the author's response and checking it. A missing reply remains pending.
+If you use teams, the [coordinator](../prompts/steering.md#teams-and-milestones) tells you who has started, what each team is testing and what changed at a milestone. Ask for the alternatives before committing to a major change. Preserve independent first readings. During shared work, [radical honesty](../.agents/skills/discover-prove-math/references/research-loop.md#radical-honesty-between-agents) means naming the exact inference in doubt, obtaining the author's response and checking it. A missing reply remains pending.
 
 ## Keep a record you can return to
 
