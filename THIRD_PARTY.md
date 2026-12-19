@@ -8,3 +8,7 @@ The collection uses the repository's [MIT licence](LICENSE). Keep the accompanyi
 - **MathWorld.** The optional vocabulary and experiment guides concern the research of Daattavya Aggarwal, Oisin Kim, Carl Henrik Ek and Challenger Mishra. They describe a separately supplied `mathworld-rl` runtime. [Research paper](https://arxiv.org/abs/2603.04528)
 
 The main research prompt is a verbatim copy of the supplied template. The project skills retain their reusable references, scripts and interface settings. The public edition omits case files from individual manuscripts and uses a self-contained worked example for the optional vocabulary. Follow the source citations inside each skill when reusing a mathematical argument.
+
+## Acknowledgements
+
+I thank Cesar Contreras for extensive discussions on agentic AI.
